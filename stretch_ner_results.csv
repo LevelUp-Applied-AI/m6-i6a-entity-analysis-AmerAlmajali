@@ -1,0 +1,699 @@
+﻿language,model,text_preview,entity_text,raw_label,mapped_label
+en,spacy,"The IPCC released its Sixth Assessment Report in March 2023, warning that global…",IPCC,MISC,MISC
+en,spacy,"The IPCC released its Sixth Assessment Report in March 2023, warning that global…",Sixth Assessment Report,MISC,MISC
+en,spacy,"The IPCC released its Sixth Assessment Report in March 2023, warning that global…",Celsius,PER,PERSON
+en,spacy,"The IPCC released its Sixth Assessment Report in March 2023, warning that global…",Antonio Guterres,PER,PERSON
+en,spacy,"The IPCC released its Sixth Assessment Report in March 2023, warning that global…",COP,ORG,ORG
+en,spacy,"At COP28 in Dubai, over 190 nations agreed to transition away from fossil fuels…",COP28,LOC,GPE
+en,spacy,"At COP28 in Dubai, over 190 nations agreed to transition away from fossil fuels…",Dubai,LOC,GPE
+en,spacy,"At COP28 in Dubai, over 190 nations agreed to transition away from fossil fuels…",United Arab Emirates,ORG,ORG
+en,spacy,"The World Bank announced a $12.5 billion climate adaptation fund in June 2024, t…",World Bank,ORG,ORG
+en,spacy,"The World Bank announced a $12.5 billion climate adaptation fund in June 2024, t…",Sub-Saharan Africa,ORG,ORG
+en,spacy,"The World Bank announced a $12.5 billion climate adaptation fund in June 2024, t…",South Asia,LOC,GPE
+en,spacy,"The World Bank announced a $12.5 billion climate adaptation fund in June 2024, t…",World Bank,ORG,ORG
+en,spacy,"The World Bank announced a $12.5 billion climate adaptation fund in June 2024, t…",Ajay Banga,PER,PERSON
+en,spacy,"Jordan's National Climate Change Policy, adopted in 2022, commits the country to…",Jordan,PER,PERSON
+en,spacy,"Jordan's National Climate Change Policy, adopted in 2022, commits the country to…",National Climate Change Policy,ORG,ORG
+en,spacy,"Jordan's National Climate Change Policy, adopted in 2022, commits the country to…",Ministry of Environment,ORG,ORG
+en,spacy,"Jordan's National Climate Change Policy, adopted in 2022, commits the country to…",UNDP,ORG,ORG
+en,spacy,"Jordan's National Climate Change Policy, adopted in 2022, commits the country to…",European Union,ORG,ORG
+en,spacy,UNFCCC Executive Secretary Simon Stiell addressed delegates at the Bonn Climate…,UNFCCC,ORG,ORG
+en,spacy,UNFCCC Executive Secretary Simon Stiell addressed delegates at the Bonn Climate…,Simon Stiell,PER,PERSON
+en,spacy,UNFCCC Executive Secretary Simon Stiell addressed delegates at the Bonn Climate…,Bonn Climate Change Conference,ORG,ORG
+en,spacy,UNFCCC Executive Secretary Simon Stiell addressed delegates at the Bonn Climate…,Paris Agreement,ORG,ORG
+en,spacy,UNFCCC Executive Secretary Simon Stiell addressed delegates at the Bonn Climate…,NDCs,MISC,MISC
+en,spacy,The European Union's Carbon Border Adjustment Mechanism entered its transitional…,European Union,ORG,ORG
+en,spacy,The European Union's Carbon Border Adjustment Mechanism entered its transitional…,Carbon Border Adjustment Mechanism,MISC,MISC
+en,spacy,The European Union's Carbon Border Adjustment Mechanism entered its transitional…,EU,ORG,ORG
+en,spacy,"In September 2023, the United Nations General Assembly hosted the Climate Ambiti…",United Nations General Assembly,ORG,ORG
+en,spacy,"In September 2023, the United Nations General Assembly hosted the Climate Ambiti…",Climate Ambition Summit,MISC,MISC
+en,spacy,"In September 2023, the United Nations General Assembly hosted the Climate Ambiti…",New York,LOC,GPE
+en,spacy,"In September 2023, the United Nations General Assembly hosted the Climate Ambiti…",Paris Agreement,ORG,ORG
+en,spacy,"FAO published its State of Food and Agriculture 2023 report, dedicating an entir…",FAO,ORG,ORG
+en,spacy,"FAO published its State of Food and Agriculture 2023 report, dedicating an entir…",State of Food and Agriculture,ORG,ORG
+en,spacy,"FAO published its State of Food and Agriculture 2023 report, dedicating an entir…",FAO,ORG,ORG
+en,spacy,"FAO published its State of Food and Agriculture 2023 report, dedicating an entir…",Qu Dongyu,PER,PERSON
+en,spacy,The Green Climate Fund approved $1.2 billion in new project funding during its O…,Green Climate Fund,ORG,ORG
+en,spacy,The Green Climate Fund approved $1.2 billion in new project funding during its O…,Songdo,LOC,GPE
+en,spacy,The Green Climate Fund approved $1.2 billion in new project funding during its O…,South Korea,LOC,GPE
+en,spacy,The Green Climate Fund approved $1.2 billion in new project funding during its O…,Bangladesh,LOC,GPE
+en,spacy,The Green Climate Fund approved $1.2 billion in new project funding during its O…,Congo Basin,LOC,GPE
+en,spacy,The Green Climate Fund approved $1.2 billion in new project funding during its O…,Jordan,LOC,GPE
+en,spacy,China's Special Envoy for Climate Change Xie Zhenhua met with US Climate Envoy J…,China's,MISC,MISC
+en,spacy,China's Special Envoy for Climate Change Xie Zhenhua met with US Climate Envoy J…,Xie Zhenhua,PER,PERSON
+en,spacy,China's Special Envoy for Climate Change Xie Zhenhua met with US Climate Envoy J…,US Climate Envoy,ORG,ORG
+en,spacy,China's Special Envoy for Climate Change Xie Zhenhua met with US Climate Envoy J…,John Kerry,PER,PERSON
+en,spacy,China's Special Envoy for Climate Change Xie Zhenhua met with US Climate Envoy J…,Sunnylands,LOC,GPE
+en,spacy,China's Special Envoy for Climate Change Xie Zhenhua met with US Climate Envoy J…,California,LOC,GPE
+en,spacy,China's Special Envoy for Climate Change Xie Zhenhua met with US Climate Envoy J…,Paris Agreement,ORG,ORG
+en,spacy,China's Special Envoy for Climate Change Xie Zhenhua met with US Climate Envoy J…,COP28,MISC,MISC
+en,spacy,Researchers at NASA's Goddard Institute for Space Studies confirmed that 2023 wa…,NASA,ORG,ORG
+en,spacy,Researchers at NASA's Goddard Institute for Space Studies confirmed that 2023 wa…,Goddard Institute for Space Studies,ORG,ORG
+en,spacy,Researchers at NASA's Goddard Institute for Space Studies confirmed that 2023 wa…,Celsius,PER,PERSON
+en,spacy,Researchers at NASA's Goddard Institute for Space Studies confirmed that 2023 wa…,El Nino,LOC,GPE
+en,spacy,Researchers at NASA's Goddard Institute for Space Studies confirmed that 2023 wa…,Southern Europe,LOC,GPE
+en,spacy,Researchers at NASA's Goddard Institute for Space Studies confirmed that 2023 wa…,North Africa,LOC,GPE
+en,spacy,Researchers at NASA's Goddard Institute for Space Studies confirmed that 2023 wa…,Middle East,LOC,GPE
+en,spacy,A study published in Science in January 2024 found that the Greenland Ice Sheet…,Science,MISC,MISC
+en,spacy,A study published in Science in January 2024 found that the Greenland Ice Sheet…,Greenland Ice Sheet,ORG,ORG
+en,spacy,A study published in Science in January 2024 found that the Greenland Ice Sheet…,GRACE,MISC,MISC
+en,spacy,A study published in Science in January 2024 found that the Greenland Ice Sheet…,GRACE-FO,MISC,MISC
+en,spacy,The Arctic sea ice extent reached its sixth-lowest level on record in September…,Arctic,LOC,GPE
+en,spacy,The Arctic sea ice extent reached its sixth-lowest level on record in September…,National Snow and,ORG,ORG
+en,spacy,The Arctic sea ice extent reached its sixth-lowest level on record in September…,Boulder,LOC,GPE
+en,spacy,The Arctic sea ice extent reached its sixth-lowest level on record in September…,Colorado,LOC,GPE
+en,spacy,The Arctic sea ice extent reached its sixth-lowest level on record in September…,Arctic,LOC,GPE
+en,spacy,Marine biologists at the Great Barrier Reef Foundation documented the fourth mas…,Great Barrier Reef Foundation,LOC,GPE
+en,spacy,Marine biologists at the Great Barrier Reef Foundation documented the fourth mas…,Celsius,PER,PERSON
+en,spacy,Marine biologists at the Great Barrier Reef Foundation documented the fourth mas…,surveyed,LOC,GPE
+en,spacy,A team from the Max Planck Institute for Meteorology published findings in Natur…,Max Planck Institute for Meteorology,ORG,ORG
+en,spacy,A team from the Max Planck Institute for Meteorology published findings in Natur…,Nature Geoscience,MISC,MISC
+en,spacy,A team from the Max Planck Institute for Meteorology published findings in Natur…,Atlantic Meridional Overturning Circulation,ORG,ORG
+en,spacy,A team from the Max Planck Institute for Meteorology published findings in Natur…,AMOC,ORG,ORG
+en,spacy,A team from the Max Planck Institute for Meteorology published findings in Natur…,North Atlantic,LOC,GPE
+en,spacy,A team from the Max Planck Institute for Meteorology published findings in Natur…,Northern Europe,LOC,GPE
+en,spacy,A team from the Max Planck Institute for Meteorology published findings in Natur…,US East Coast,ORG,ORG
+en,spacy,Atmospheric CO2 concentrations at the Mauna Loa Observatory in Hawaii reached 42…,CO2,MISC,MISC
+en,spacy,Atmospheric CO2 concentrations at the Mauna Loa Observatory in Hawaii reached 42…,Mauna Loa Observatory,LOC,GPE
+en,spacy,Atmospheric CO2 concentrations at the Mauna Loa Observatory in Hawaii reached 42…,Hawaii,LOC,GPE
+en,spacy,Atmospheric CO2 concentrations at the Mauna Loa Observatory in Hawaii reached 42…,NOAA,ORG,ORG
+en,spacy,Researchers from the University of Leeds quantified that global glacier mass los…,University of Leeds,ORG,ORG
+en,spacy,Researchers from the University of Leeds quantified that global glacier mass los…,Geophysical Research Letters,ORG,ORG
+en,spacy,Researchers from the University of Leeds quantified that global glacier mass los…,Himalayan,PER,PERSON
+en,spacy,The World Meteorological Organization reported that global mean sea level rose b…,World Meteorological Organization,ORG,ORG
+en,spacy,The World Meteorological Organization reported that global mean sea level rose b…,WMO,ORG,ORG
+en,spacy,The World Meteorological Organization reported that global mean sea level rose b…,Celeste Saulo,PER,PERSON
+en,spacy,A study in the Proceedings of the National Academy of Sciences found that permaf…,Proceedings of the National Academy of Sciences,MISC,MISC
+en,spacy,A study in the Proceedings of the National Academy of Sciences found that permaf…,Siberia,LOC,GPE
+en,spacy,A study in the Proceedings of the National Academy of Sciences found that permaf…,Alaska,LOC,GPE
+en,spacy,A study in the Proceedings of the National Academy of Sciences found that permaf…,CO2,MISC,MISC
+en,spacy,Scientists at the Potsdam Institute for Climate Impact Research modeled tipping…,Potsdam Institute for Climate Impact Research,ORG,ORG
+en,spacy,Scientists at the Potsdam Institute for Climate Impact Research modeled tipping…,Greenland Ice Sheet,ORG,ORG
+en,spacy,Scientists at the Potsdam Institute for Climate Impact Research modeled tipping…,West Antarctic Ice Sheet,ORG,ORG
+en,spacy,Scientists at the Potsdam Institute for Climate Impact Research modeled tipping…,Atlantic Meridional Overturning Circulation,ORG,ORG
+en,spacy,Scientists at the Potsdam Institute for Climate Impact Research modeled tipping…,Science,MISC,MISC
+en,spacy,The European Space Agency's Copernicus Climate Change Service reported that Sept…,European Space Agency,ORG,ORG
+en,spacy,The European Space Agency's Copernicus Climate Change Service reported that Sept…,Copernicus Climate Change Service,ORG,ORG
+en,spacy,The European Space Agency's Copernicus Climate Change Service reported that Sept…,Celsius,PER,PERSON
+en,spacy,The European Space Agency's Copernicus Climate Change Service reported that Sept…,El Nino,PER,PERSON
+en,spacy,The European Space Agency's Copernicus Climate Change Service reported that Sept…,Saharan,PER,PERSON
+en,spacy,The European Space Agency's Copernicus Climate Change Service reported that Sept…,Antarctic sea,LOC,GPE
+en,spacy,The European Space Agency's Copernicus Climate Change Service reported that Sept…,Carlo Buontempo,PER,PERSON
+en,spacy,Ocean acidification has increased by 30% since 1800 due to absorption of atmosph…,CO2,MISC,MISC
+en,spacy,Ocean acidification has increased by 30% since 1800 due to absorption of atmosph…,Annual Review of Marine Science,MISC,MISC
+en,spacy,Ocean acidification has increased by 30% since 1800 due to absorption of atmosph…,pH,ORG,ORG
+en,spacy,Ocean acidification has increased by 30% since 1800 due to absorption of atmosph…,Southern Ocean,LOC,GPE
+en,spacy,Ocean acidification has increased by 30% since 1800 due to absorption of atmosph…,Arctic,LOC,GPE
+en,spacy,"The Dead Sea has lost approximately one-third of its surface area since 1960, wi…",Dead Sea,LOC,GPE
+en,spacy,"The Dead Sea has lost approximately one-third of its surface area since 1960, wi…",Jordan River,LOC,GPE
+en,spacy,"The Dead Sea has lost approximately one-third of its surface area since 1960, wi…",Sinkholes,LOC,GPE
+en,spacy,"The Dead Sea has lost approximately one-third of its surface area since 1960, wi…",Jordan,LOC,GPE
+en,spacy,"The Dead Sea has lost approximately one-third of its surface area since 1960, wi…",West Bank,ORG,ORG
+en,spacy,"Mediterranean wildfires in the summer of 2023 burned over 400,000 hectares acros…",Mediterranean,MISC,MISC
+en,spacy,"Mediterranean wildfires in the summer of 2023 burned over 400,000 hectares acros…",Greece,LOC,GPE
+en,spacy,"Mediterranean wildfires in the summer of 2023 burned over 400,000 hectares acros…",Turkey,LOC,GPE
+en,spacy,"Mediterranean wildfires in the summer of 2023 burned over 400,000 hectares acros…",Algeria,LOC,GPE
+en,spacy,"Mediterranean wildfires in the summer of 2023 burned over 400,000 hectares acros…",Tunisia,LOC,GPE
+en,spacy,"Mediterranean wildfires in the summer of 2023 burned over 400,000 hectares acros…",Celsius,PER,PERSON
+en,spacy,"Mediterranean wildfires in the summer of 2023 burned over 400,000 hectares acros…",Sicily,LOC,GPE
+en,spacy,"Mediterranean wildfires in the summer of 2023 burned over 400,000 hectares acros…",European,MISC,MISC
+en,spacy,"Mediterranean wildfires in the summer of 2023 burned over 400,000 hectares acros…",Mediterranean,MISC,MISC
+en,spacy,"Pacific Island nations including Tuvalu, Kiribati, and the Marshall Islands face…",Pacific Island,LOC,GPE
+en,spacy,"Pacific Island nations including Tuvalu, Kiribati, and the Marshall Islands face…",Tuvalu,LOC,GPE
+en,spacy,"Pacific Island nations including Tuvalu, Kiribati, and the Marshall Islands face…",Kiribati,LOC,GPE
+en,spacy,"Pacific Island nations including Tuvalu, Kiribati, and the Marshall Islands face…",Marshall Islands,LOC,GPE
+en,spacy,"Pacific Island nations including Tuvalu, Kiribati, and the Marshall Islands face…",Marshall Islands,LOC,GPE
+en,spacy,"Pacific Island nations including Tuvalu, Kiribati, and the Marshall Islands face…",Tuvalu,LOC,GPE
+en,spacy,"Pacific Island nations including Tuvalu, Kiribati, and the Marshall Islands face…",Australia,LOC,GPE
+en,spacy,"Flash floods in Derna, Libya in September 2023 killed over 11,000 people and dis…",Flash,MISC,MISC
+en,spacy,"Flash floods in Derna, Libya in September 2023 killed over 11,000 people and dis…",Derna,LOC,GPE
+en,spacy,"Flash floods in Derna, Libya in September 2023 killed over 11,000 people and dis…",Libya,LOC,GPE
+en,spacy,"Flash floods in Derna, Libya in September 2023 killed over 11,000 people and dis…",Storm Daniel,PER,PERSON
+en,spacy,"Jordan is classified as one of the most water-scarce countries in the world, wit…",Jordan,PER,PERSON
+en,spacy,"Jordan is classified as one of the most water-scarce countries in the world, wit…",Jordan Valley,LOC,GPE
+en,spacy,"Saharan dust storms have increased in frequency by 25% since 2000, according to…",Saharan,PER,PERSON
+en,spacy,"Saharan dust storms have increased in frequency by 25% since 2000, according to…",African Union,ORG,ORG
+en,spacy,"Saharan dust storms have increased in frequency by 25% since 2000, according to…",Climate Research Centre,ORG,ORG
+en,spacy,"Saharan dust storms have increased in frequency by 25% since 2000, according to…",Mediterranean,MISC,MISC
+en,spacy,"Saharan dust storms have increased in frequency by 25% since 2000, according to…",Southern Europe,LOC,GPE
+en,spacy,"Saharan dust storms have increased in frequency by 25% since 2000, according to…",Scandinavia,LOC,GPE
+en,spacy,"Amman experienced its hottest summer on record in 2023, with temperatures exceed…",Amman,PER,PERSON
+en,spacy,"Amman experienced its hottest summer on record in 2023, with temperatures exceed…",Celsius,PER,PERSON
+en,spacy,"Amman experienced its hottest summer on record in 2023, with temperatures exceed…",Jordanian Department of Meteorology,ORG,ORG
+en,spacy,"Amman experienced its hottest summer on record in 2023, with temperatures exceed…",Celsius,PER,PERSON
+en,spacy,The IPCC Working Group II report documents that climate change has already reduc…,IPCC Working Group II,ORG,ORG
+en,spacy,The IPCC Working Group II report documents that climate change has already reduc…,South Asia,LOC,GPE
+en,spacy,The IPCC Working Group II report documents that climate change has already reduc…,Sub-Saharan Africa,LOC,GPE
+en,spacy,"Hurricane Otis made landfall near Acapulco, Mexico on October 25, 2023 as a Cate…",Hurricane Otis,MISC,MISC
+en,spacy,"Hurricane Otis made landfall near Acapulco, Mexico on October 25, 2023 as a Cate…",Acapulco,LOC,GPE
+en,spacy,"Hurricane Otis made landfall near Acapulco, Mexico on October 25, 2023 as a Cate…",Mexico,LOC,GPE
+en,spacy,"Hurricane Otis made landfall near Acapulco, Mexico on October 25, 2023 as a Cate…",Category 5,MISC,MISC
+en,spacy,"Hurricane Otis made landfall near Acapulco, Mexico on October 25, 2023 as a Cate…",Category,LOC,GPE
+en,spacy,"Hurricane Otis made landfall near Acapulco, Mexico on October 25, 2023 as a Cate…",Eastern Pacific,LOC,GPE
+en,spacy,The Sahel region of Africa experienced its worst food crisis in a decade during…,Sahel,LOC,GPE
+en,spacy,The Sahel region of Africa experienced its worst food crisis in a decade during…,Africa,LOC,GPE
+en,spacy,The Sahel region of Africa experienced its worst food crisis in a decade during…,Burkina Faso,LOC,GPE
+en,spacy,The Sahel region of Africa experienced its worst food crisis in a decade during…,Mali,LOC,GPE
+en,spacy,The Sahel region of Africa experienced its worst food crisis in a decade during…,Niger,LOC,GPE
+en,spacy,The Sahel region of Africa experienced its worst food crisis in a decade during…,Chad,LOC,GPE
+en,spacy,The Sahel region of Africa experienced its worst food crisis in a decade during…,World Food Programme,MISC,MISC
+en,spacy,Glacial lake outburst floods in the Himalayas have increased by 10 times since 1…,Himalayas,LOC,GPE
+en,spacy,Glacial lake outburst floods in the Himalayas have increased by 10 times since 1…,GLOF,ORG,ORG
+en,spacy,Glacial lake outburst floods in the Himalayas have increased by 10 times since 1…,Sikkim,LOC,GPE
+en,spacy,Glacial lake outburst floods in the Himalayas have increased by 10 times since 1…,India,LOC,GPE
+en,spacy,Glacial lake outburst floods in the Himalayas have increased by 10 times since 1…,Teesta III,MISC,MISC
+en,spacy,Glacial lake outburst floods in the Himalayas have increased by 10 times since 1…,Hindu Kush Himalaya,LOC,GPE
+en,spacy,Coral reef ecosystems that support the livelihoods of approximately 500 million…,Caribbean,MISC,MISC
+en,spacy,"Jordan's Disi Water Conveyance Project, completed in 2013 at a cost of $990 mill…",Jordan,PER,PERSON
+en,spacy,"Jordan's Disi Water Conveyance Project, completed in 2013 at a cost of $990 mill…",Disi Water Conveyance Project,MISC,MISC
+en,spacy,"Jordan's Disi Water Conveyance Project, completed in 2013 at a cost of $990 mill…",Disi,LOC,GPE
+en,spacy,"Jordan's Disi Water Conveyance Project, completed in 2013 at a cost of $990 mill…",Amman,LOC,GPE
+en,spacy,"Jordan's Disi Water Conveyance Project, completed in 2013 at a cost of $990 mill…",Aqaba,LOC,GPE
+en,spacy,The Kingdom of Jordan inaugurated a 200-megawatt solar power plant in Mafraq in…,Kingdom of Jordan,LOC,GPE
+en,spacy,The Kingdom of Jordan inaugurated a 200-megawatt solar power plant in Mafraq in…,Mafraq,LOC,GPE
+en,spacy,The Kingdom of Jordan inaugurated a 200-megawatt solar power plant in Mafraq in…,Jordan,PER,PERSON
+en,spacy,The Kingdom of Jordan inaugurated a 200-megawatt solar power plant in Mafraq in…,Mafraq,LOC,GPE
+en,spacy,The Kingdom of Jordan inaugurated a 200-megawatt solar power plant in Mafraq in…,European Bank for Reconstruction and Development,ORG,ORG
+en,spacy,Singapore's national adaptation strategy includes a $72 billion investment over…,Singapore,LOC,GPE
+en,spacy,Singapore's national adaptation strategy includes a $72 billion investment over…,Tuas Nexus,MISC,MISC
+en,spacy,UNEP's Adaptation Gap Report 2023 found that adaptation finance needs in develop…,UNEP,ORG,ORG
+en,spacy,UNEP's Adaptation Gap Report 2023 found that adaptation finance needs in develop…,Adaptation Gap Report 2023,MISC,MISC
+en,spacy,"The Netherlands' Room for the River program, completed in 2019 at a cost of 2.3…",Netherlands,LOC,GPE
+en,spacy,"The Netherlands' Room for the River program, completed in 2019 at a cost of 2.3…",Rhine,LOC,GPE
+en,spacy,"The Netherlands' Room for the River program, completed in 2019 at a cost of 2.3…",Meuse,LOC,GPE
+en,spacy,"The Netherlands' Room for the River program, completed in 2019 at a cost of 2.3…",IJssel,LOC,GPE
+en,spacy,"The Netherlands' Room for the River program, completed in 2019 at a cost of 2.3…",Europe,LOC,GPE
+en,spacy,Kenya's Great Green Wall initiative has planted over 15 million trees along a 40…,Kenya,LOC,GPE
+en,spacy,Kenya's Great Green Wall initiative has planted over 15 million trees along a 40…,Great Green Wall,LOC,GPE
+en,spacy,Kenya's Great Green Wall initiative has planted over 15 million trees along a 40…,FAO,ORG,ORG
+en,spacy,Kenya's Great Green Wall initiative has planted over 15 million trees along a 40…,World Bank,ORG,ORG
+en,spacy,"Bangladesh's Cyclone Preparedness Programme, established in 1972 and expanded wi…",Bangladesh,LOC,GPE
+en,spacy,"Bangladesh's Cyclone Preparedness Programme, established in 1972 and expanded wi…",Cyclone Preparedness Programme,MISC,MISC
+en,spacy,"Bangladesh's Cyclone Preparedness Programme, established in 1972 and expanded wi…",Red Cross,ORG,ORG
+en,spacy,"Abu Dhabi's Masdar City, a planned sustainable urban development, integrates pas…",Abu Dhabi,LOC,GPE
+en,spacy,"Abu Dhabi's Masdar City, a planned sustainable urban development, integrates pas…",Masdar City,LOC,GPE
+en,spacy,"Abu Dhabi's Masdar City, a planned sustainable urban development, integrates pas…",Celsius,PER,PERSON
+en,spacy,"Abu Dhabi's Masdar City, a planned sustainable urban development, integrates pas…",Masdar City,LOC,GPE
+en,spacy,"Abu Dhabi's Masdar City, a planned sustainable urban development, integrates pas…",International Renewable Energy Agency,ORG,ORG
+en,spacy,"The city of Amman launched its Climate Action Plan in 2021, targeting a 40% redu…",Amman,LOC,GPE
+en,spacy,"The city of Amman launched its Climate Action Plan in 2021, targeting a 40% redu…",Climate Action Plan,ORG,ORG
+en,spacy,"The city of Amman launched its Climate Action Plan in 2021, targeting a 40% redu…",C40 Cities Climate Leadership Group,MISC,MISC
+en,spacy,"Israel's Sorek B desalination plant, scheduled for completion in 2025, will prod…",Israel,LOC,GPE
+en,spacy,"Israel's Sorek B desalination plant, scheduled for completion in 2025, will prod…",Sorek B,MISC,MISC
+en,spacy,"Israel's Sorek B desalination plant, scheduled for completion in 2025, will prod…",membranes,PER,PERSON
+en,spacy,"Israel's Sorek B desalination plant, scheduled for completion in 2025, will prod…",Israel,LOC,GPE
+en,spacy,"Costa Rica achieved 99.5% renewable electricity generation in 2023, drawing on h…",Costa Rica,LOC,GPE
+en,spacy,"Costa Rica achieved 99.5% renewable electricity generation in 2023, drawing on h…",Costa Rica,LOC,GPE
+en,spacy,"Costa Rica achieved 99.5% renewable electricity generation in 2023, drawing on h…",National Decarbonization Plan,ORG,ORG
+en,spacy,The African Development Bank's Desert to Power initiative aims to install 10 gig…,African Development Bank's Desert,ORG,ORG
+en,spacy,The African Development Bank's Desert to Power initiative aims to install 10 gig…,Power,MISC,MISC
+en,spacy,The African Development Bank's Desert to Power initiative aims to install 10 gig…,Sahel,PER,PERSON
+en,spacy,India's updated Nationally Determined Contribution pledges to achieve 50% cumula…,India,LOC,GPE
+en,spacy,India's updated Nationally Determined Contribution pledges to achieve 50% cumula…,Nationally Determined Contribution,PER,PERSON
+en,spacy,India's updated Nationally Determined Contribution pledges to achieve 50% cumula…,Narendra Modi,PER,PERSON
+en,spacy,India's updated Nationally Determined Contribution pledges to achieve 50% cumula…,COP26,MISC,MISC
+en,spacy,India's updated Nationally Determined Contribution pledges to achieve 50% cumula…,Glasgow,LOC,GPE
+en,spacy,"The Loss and Damage Fund, established at COP27 in Sharm el-Sheikh and operationa…",The Loss and Damage Fund,MISC,MISC
+en,spacy,"The Loss and Damage Fund, established at COP27 in Sharm el-Sheikh and operationa…",COP27,MISC,MISC
+en,spacy,"The Loss and Damage Fund, established at COP27 in Sharm el-Sheikh and operationa…",Sharm el-Sheikh,LOC,GPE
+en,spacy,"The Loss and Damage Fund, established at COP27 in Sharm el-Sheikh and operationa…",COP28,MISC,MISC
+en,spacy,"The Loss and Damage Fund, established at COP27 in Sharm el-Sheikh and operationa…",Germany,LOC,GPE
+en,spacy,"The Loss and Damage Fund, established at COP27 in Sharm el-Sheikh and operationa…",UAE,LOC,GPE
+en,spacy,"The Loss and Damage Fund, established at COP27 in Sharm el-Sheikh and operationa…",United Kingdom,LOC,GPE
+en,spacy,Brazil's Ministry of Environment and Climate Change announced in August 2023 tha…,Brazil,LOC,GPE
+en,spacy,Brazil's Ministry of Environment and Climate Change announced in August 2023 tha…,Ministry of Environment and Climate Change,ORG,ORG
+en,spacy,Brazil's Ministry of Environment and Climate Change announced in August 2023 tha…,Amazon,LOC,GPE
+en,spacy,Brazil's Ministry of Environment and Climate Change announced in August 2023 tha…,Lula da Silva,PER,PERSON
+en,spacy,Brazil's Ministry of Environment and Climate Change announced in August 2023 tha…,IBAMA,ORG,ORG
+en,spacy,Brazil's Ministry of Environment and Climate Change announced in August 2023 tha…,Amazon Fund,LOC,GPE
+en,spacy,Brazil's Ministry of Environment and Climate Change announced in August 2023 tha…,Norway,LOC,GPE
+en,spacy,Brazil's Ministry of Environment and Climate Change announced in August 2023 tha…,Germany,LOC,GPE
+en,spacy,The International Energy Agency's Net Zero by 2050 roadmap states that no new oi…,International Energy Agency,ORG,ORG
+en,spacy,The International Energy Agency's Net Zero by 2050 roadmap states that no new oi…,Net Zero,MISC,MISC
+en,spacy,The International Energy Agency's Net Zero by 2050 roadmap states that no new oi…,IEA Executive Director,ORG,ORG
+en,spacy,The International Energy Agency's Net Zero by 2050 roadmap states that no new oi…,Fatih Birol,PER,PERSON
+ar,spacy,أصدرت الهيئة الحكومية الدولية المعنية بتغير المناخ تقريرها التجميعي السادس في ما…,وأكد التقرير,PER,PERSON
+ar,spacy,وقّع الأردن اتفاقية شراكة مع البنك الدولي في يونيو 2024 لتمويل مشاريع التكيف مع…,وقّع الأردن,MISC,MISC
+ar,spacy,وقّع الأردن اتفاقية شراكة مع البنك الدولي في يونيو 2024 لتمويل مشاريع التكيف مع…,وأكد وزير,PER,PERSON
+ar,spacy,اعتمدت الأمم المتحدة إطار كونمينغ-مونتريال العالمي للتنوع البيولوجي في ديسمبر 20…,ويرتبط,PER,PERSON
+ar,spacy,أطلق الاتحاد الأوروبي آلية تعديل حدود الكربون في أكتوبر 2023، والتي تلزم المستور…,وتهدف,MISC,MISC
+ar,spacy,أطلق الاتحاد الأوروبي آلية تعديل حدود الكربون في أكتوبر 2023، والتي تلزم المستور…,دول,ORG,ORG
+ar,spacy,صادق البرلمان الأردني على قانون الطاقة المتجددة وكفاءة الطاقة في ديسمبر 2023، وا…,يُدار,MISC,MISC
+ar,spacy,أكد باحثون في معهد غودارد لدراسات الفضاء التابع لوكالة ناسا أن عام 2023 كان الأك…,وساهمت,PER,PERSON
+ar,spacy,كشفت دراسة نُشرت في مجلة ساينس أن الغطاء الجليدي في غرينلاند فقد حوالي 270 مليار…,نُشرت,MISC,MISC
+ar,spacy,بلغ تركيز ثاني أكسيد الكربون في الغلاف الجوي 424 جزءاً في المليون في مايو 2024 و…,ويمثل,LOC,GPE
+ar,spacy,وثّق علماء الأحياء البحرية حدث ابيضاض مرجاني جماعي رابع في الحيد المرجاني العظيم…,وثّق,ORG,ORG
+ar,spacy,وثّق علماء الأحياء البحرية حدث ابيضاض مرجاني جماعي رابع في الحيد المرجاني العظيم…,وتجاوزت درجات,PER,PERSON
+ar,spacy,أظهرت بيانات القمر الاصطناعي كوبرنيكوس أن سبتمبر 2023 كان أكثر دفئاً بمقدار 1.75…,ودُفعت,MISC,MISC
+ar,spacy,قدّر مشروع الكربون العالمي أن إجمالي انبعاثات ثاني أكسيد الكربون من الوقود الأحف…,قدّر,LOC,GPE
+ar,spacy,شهدت عمّان صيفها الأكثر حرارة على الإطلاق في عام 2023، حيث تجاوزت درجات الحرارة…,وأفادت دائرة,PER,PERSON
+ar,spacy,يُصنّف الأردن من أكثر البلدان شحاً في المياه عالمياً، حيث يبلغ نصيب الفرد من الم…,متر مكعب,PER,PERSON
+ar,spacy,يُصنّف الأردن من أكثر البلدان شحاً في المياه عالمياً، حيث يبلغ نصيب الفرد من الم…,ويهدد الجمع,PER,PERSON
+ar,spacy,"تسببت الفيضانات المفاجئة في درنة بليبيا في سبتمبر 2023 في مقتل أكثر من 11,000 شخ…",وقُدرت,MISC,MISC
+ar,spacy,حذّر تقرير الهيئة الحكومية الدولية المعنية بتغير المناخ من أن تغير المناخ قد خفض…,حذّر,MISC,MISC
+ar,spacy,حذّر تقرير الهيئة الحكومية الدولية المعنية بتغير المناخ من أن تغير المناخ قد خفض…,قد خفض,PER,PERSON
+ar,spacy,ازدادت العواصف الرملية القادمة من الصحراء الكبرى بنسبة 25% منذ عام 2000. وتحمل ه…,وتحمل,LOC,GPE
+ar,spacy,"التهمت حرائق الغابات في حوض البحر الأبيض المتوسط صيف 2023 أكثر من 400,000 هكتار…",وتجاوزت درجات,PER,PERSON
+ar,spacy,"التهمت حرائق الغابات في حوض البحر الأبيض المتوسط صيف 2023 أكثر من 400,000 هكتار…",جديداً.,MISC,MISC
+ar,spacy,أطلقت مدينة عمّان خطة العمل المناخي في عام 2021 بهدف خفض انبعاثات غازات الاحتباس…,خفض انبعاثات,PER,PERSON
+ar,spacy,أطلقت مدينة عمّان خطة العمل المناخي في عام 2021 بهدف خفض انبعاثات غازات الاحتباس…,وتشمل المبادرات الرئيسية,PER,PERSON
+ar,spacy,يوفر مشروع نقل مياه الديسي في الأردن 100 مليون متر مكعب من المياه سنوياً إلى عمّ…,يوفر,LOC,GPE
+ar,spacy,يوفر مشروع نقل مياه الديسي في الأردن 100 مليون متر مكعب من المياه سنوياً إلى عمّ…,متر مكعب,PER,PERSON
+ar,spacy,يوفر مشروع نقل مياه الديسي في الأردن 100 مليون متر مكعب من المياه سنوياً إلى عمّ…,غير,ORG,ORG
+ar,spacy,يوفر مشروع نقل مياه الديسي في الأردن 100 مليون متر مكعب من المياه سنوياً إلى عمّ…,حالياً,MISC,MISC
+ar,spacy,حققت كوستاريكا نسبة 99.5% من توليد الكهرباء من مصادر متجددة في عام 2023، مستفيدة…,والحرارية,ORG,ORG
+ar,spacy,تهدف مبادرة بنك التنمية الأفريقي 'من الصحراء إلى الطاقة' إلى تركيب 10 غيغاواط من…,وحتى,LOC,GPE
+ar,spacy,أعطت خطة التكيف الوطنية المصرية الأولوية لدلتا النيل، حيث تواجه 50% من الأراضي ا…,صرف,ORG,ORG
+ar,spacy,أطلقت مدينة المدينة المنورة مبادرة التبريد الحضري في عام 2023 باستخدام أسطح طرق…,ويستهدف,PER,PERSON
+ar,spacy,أطلقت مدينة المدينة المنورة مبادرة التبريد الحضري في عام 2023 باستخدام أسطح طرق…,درجات مئوية,PER,PERSON
+ar,spacy,أظهرت دراسة نُشرت في مجلة نيتشر كوميونيكيشنز أن القطب الشمالي قد يشهد أول صيف خا…,نُشرت,MISC,MISC
+ar,spacy,أظهرت دراسة نُشرت في مجلة نيتشر كوميونيكيشنز أن القطب الشمالي قد يشهد أول صيف خا…,واستخدم,MISC,MISC
+ar,spacy,"بلغ تركيز الميثان في الغلاف الجوي 1,923 جزءاً في المليار في عام 2023، أي أكثر من…",ضعف,ORG,ORG
+ar,spacy,"بلغ تركيز الميثان في الغلاف الجوي 1,923 جزءاً في المليار في عام 2023، أي أكثر من…",أُطلق,MISC,MISC
+ar,spacy,يهدد تغير المناخ قطاع الزراعة في الأردن الذي يعتمد على مياه الأمطار بنسبة 85%. و…,يهدد,PER,PERSON
+ar,spacy,يهدد تغير المناخ قطاع الزراعة في الأردن الذي يعتمد على مياه الأمطار بنسبة 85%. و…,وانخفض,PER,PERSON
+ar,spacy,يهدد تغير المناخ قطاع الزراعة في الأردن الذي يعتمد على مياه الأمطار بنسبة 85%. و…,درجات الحرارة,PER,PERSON
+ar,spacy,وثّق تقرير صندوق المناخ الأخضر الموافقة على 1.2 مليار دولار من التمويل الجديد لل…,وثّق,ORG,ORG
+ar,spacy,وثّق تقرير صندوق المناخ الأخضر الموافقة على 1.2 مليار دولار من التمويل الجديد لل…,وتشمل,PER,PERSON
+ar,spacy,تكشف البيانات الحديثة أن منطقة الشرق الأوسط وشمال أفريقيا تسجل معدلات احترار تفو…,درجات الحرارة,PER,PERSON
+ar,spacy,تكشف البيانات الحديثة أن منطقة الشرق الأوسط وشمال أفريقيا تسجل معدلات احترار تفو…,وتحذر الدراسات,PER,PERSON
+ar,spacy,أعلن البنك الأوروبي لإعادة الإعمار والتنمية عن تمويل بقيمة 500 مليون دولار لمشار…,وتشمل,PER,PERSON
+ar,spacy,أظهرت دراسة أجراها باحثون من جامعة الأردن أن مستويات المياه الجوفية في حوض عمّان…,ويعاني الحوض,PER,PERSON
+ar,spacy,رصد علماء المناخ تغيرات كبيرة في أنماط هطول الأمطار فوق منطقة حوض البحر الأبيض ا…,وانخفض,PER,PERSON
+ar,spacy,رصد علماء المناخ تغيرات كبيرة في أنماط هطول الأمطار فوق منطقة حوض البحر الأبيض ا…,ويتوقع,LOC,GPE
+ar,spacy,أطلقت الحكومة الأردنية برنامجاً وطنياً لترشيد استهلاك المياه في القطاع الزراعي ي…,متر مكعب,PER,PERSON
+en,hf,"The IPCC released its Sixth Assessment Report in March 2023, warning that global…",Antonio Guterres,PER,PERSON
+en,hf,"The IPCC released its Sixth Assessment Report in March 2023, warning that global…",COP,ORG,ORG
+en,hf,"At COP28 in Dubai, over 190 nations agreed to transition away from fossil fuels…",COP,ORG,ORG
+en,hf,"At COP28 in Dubai, over 190 nations agreed to transition away from fossil fuels…",Dubai,LOC,GPE
+en,hf,"At COP28 in Dubai, over 190 nations agreed to transition away from fossil fuels…",United Arab Emirates,PER,PERSON
+en,hf,"At COP28 in Dubai, over 190 nations agreed to transition away from fossil fuels…",cy,PER,PERSON
+en,hf,"The World Bank announced a $12.5 billion climate adaptation fund in June 2024, t…",World Bank,ORG,ORG
+en,hf,"The World Bank announced a $12.5 billion climate adaptation fund in June 2024, t…",Sub-Saharan Africa,LOC,GPE
+en,hf,"The World Bank announced a $12.5 billion climate adaptation fund in June 2024, t…",South Asia,LOC,GPE
+en,hf,"The World Bank announced a $12.5 billion climate adaptation fund in June 2024, t…",World Bank President,ORG,ORG
+en,hf,"The World Bank announced a $12.5 billion climate adaptation fund in June 2024, t…",Ajay Banga,PER,PERSON
+en,hf,"Jordan's National Climate Change Policy, adopted in 2022, commits the country to…",National Climate Change Policy,ORG,ORG
+en,hf,"Jordan's National Climate Change Policy, adopted in 2022, commits the country to…",Ministry of Environment,ORG,ORG
+en,hf,"Jordan's National Climate Change Policy, adopted in 2022, commits the country to…",UNDP,ORG,ORG
+en,hf,"Jordan's National Climate Change Policy, adopted in 2022, commits the country to…",European Union,ORG,ORG
+en,hf,UNFCCC Executive Secretary Simon Stiell addressed delegates at the Bonn Climate…,UNFCCC Executive Secretary,ORG,ORG
+en,hf,UNFCCC Executive Secretary Simon Stiell addressed delegates at the Bonn Climate…,Simon Stiell,PER,PERSON
+en,hf,UNFCCC Executive Secretary Simon Stiell addressed delegates at the Bonn Climate…,Bonn Climate Change Conference,ORG,ORG
+en,hf,UNFCCC Executive Secretary Simon Stiell addressed delegates at the Bonn Climate…,Paris Agreement,ORG,ORG
+en,hf,The European Union's Carbon Border Adjustment Mechanism entered its transitional…,European Union,ORG,ORG
+en,hf,The European Union's Carbon Border Adjustment Mechanism entered its transitional…,s,ORG,ORG
+en,hf,The European Union's Carbon Border Adjustment Mechanism entered its transitional…,Carbon Border Adjustment Mechanism,ORG,ORG
+en,hf,The European Union's Carbon Border Adjustment Mechanism entered its transitional…,EU climate ambition,ORG,ORG
+en,hf,"In September 2023, the United Nations General Assembly hosted the Climate Ambiti…",United Nations General Assembly,ORG,ORG
+en,hf,"In September 2023, the United Nations General Assembly hosted the Climate Ambiti…",Climate Ambition Summit,ORG,ORG
+en,hf,"In September 2023, the United Nations General Assembly hosted the Climate Ambiti…",New York,LOC,GPE
+en,hf,"In September 2023, the United Nations General Assembly hosted the Climate Ambiti…",Paris Agreement,ORG,ORG
+en,hf,"FAO published its State of Food and Agriculture 2023 report, dedicating an entir…",FAO,ORG,ORG
+en,hf,"FAO published its State of Food and Agriculture 2023 report, dedicating an entir…",State of Food and Agriculture 2023,ORG,ORG
+en,hf,"FAO published its State of Food and Agriculture 2023 report, dedicating an entir…",Qu Dongyu,PER,PERSON
+en,hf,The Green Climate Fund approved $1.2 billion in new project funding during its O…,Green Climate Fund,ORG,ORG
+en,hf,The Green Climate Fund approved $1.2 billion in new project funding during its O…,Songdo,LOC,GPE
+en,hf,The Green Climate Fund approved $1.2 billion in new project funding during its O…,South Korea,LOC,GPE
+en,hf,The Green Climate Fund approved $1.2 billion in new project funding during its O…,Bangladesh,LOC,GPE
+en,hf,The Green Climate Fund approved $1.2 billion in new project funding during its O…,Congo Basin,LOC,GPE
+en,hf,The Green Climate Fund approved $1.2 billion in new project funding during its O…,Jordan,LOC,GPE
+en,hf,China's Special Envoy for Climate Change Xie Zhenhua met with US Climate Envoy J…,China's Special Envoy for Climate Change,ORG,ORG
+en,hf,China's Special Envoy for Climate Change Xie Zhenhua met with US Climate Envoy J…,Xie Zhenhua,PER,PERSON
+en,hf,China's Special Envoy for Climate Change Xie Zhenhua met with US Climate Envoy J…,US Climate Envoy,ORG,ORG
+en,hf,China's Special Envoy for Climate Change Xie Zhenhua met with US Climate Envoy J…,John Kerry,PER,PERSON
+en,hf,China's Special Envoy for Climate Change Xie Zhenhua met with US Climate Envoy J…,"Sunnylands, California",LOC,GPE
+en,hf,China's Special Envoy for Climate Change Xie Zhenhua met with US Climate Envoy J…,Paris Agreement,ORG,ORG
+en,hf,China's Special Envoy for Climate Change Xie Zhenhua met with US Climate Envoy J…,COP28,ORG,ORG
+en,hf,Researchers at NASA's Goddard Institute for Space Studies confirmed that 2023 wa…,NASA,ORG,ORG
+en,hf,Researchers at NASA's Goddard Institute for Space Studies confirmed that 2023 wa…,Goddard Institute for Space Studies,ORG,ORG
+en,hf,Researchers at NASA's Goddard Institute for Space Studies confirmed that 2023 wa…,El Nino,ORG,ORG
+en,hf,Researchers at NASA's Goddard Institute for Space Studies confirmed that 2023 wa…,Southern Europe,LOC,GPE
+en,hf,Researchers at NASA's Goddard Institute for Space Studies confirmed that 2023 wa…,North Africa,LOC,GPE
+en,hf,Researchers at NASA's Goddard Institute for Space Studies confirmed that 2023 wa…,Middle East,LOC,GPE
+en,hf,A study published in Science in January 2024 found that the Greenland Ice Sheet…,Science,ORG,ORG
+en,hf,A study published in Science in January 2024 found that the Greenland Ice Sheet…,Greenland Ice,LOC,GPE
+en,hf,A study published in Science in January 2024 found that the Greenland Ice Sheet…,She,ORG,ORG
+en,hf,A study published in Science in January 2024 found that the Greenland Ice Sheet…,et,LOC,GPE
+en,hf,A study published in Science in January 2024 found that the Greenland Ice Sheet…,satellite gravimetry,ORG,ORG
+en,hf,A study published in Science in January 2024 found that the Greenland Ice Sheet…,GRACE,ORG,ORG
+en,hf,A study published in Science in January 2024 found that the Greenland Ice Sheet…,GRACE-FO,ORG,ORG
+en,hf,The Arctic sea ice extent reached its sixth-lowest level on record in September…,Arctic sea ice extent,LOC,GPE
+en,hf,The Arctic sea ice extent reached its sixth-lowest level on record in September…,National Snow and Ice Data Center,ORG,ORG
+en,hf,The Arctic sea ice extent reached its sixth-lowest level on record in September…,"Boulder, Colorado",LOC,GPE
+en,hf,The Arctic sea ice extent reached its sixth-lowest level on record in September…,Ar,LOC,GPE
+en,hf,Marine biologists at the Great Barrier Reef Foundation documented the fourth mas…,biologi,ORG,ORG
+en,hf,Marine biologists at the Great Barrier Reef Foundation documented the fourth mas…,Great Barrier Reef Foundation,ORG,ORG
+en,hf,A team from the Max Planck Institute for Meteorology published findings in Natur…,Max Planck Institute for Meteorology,ORG,ORG
+en,hf,A team from the Max Planck Institute for Meteorology published findings in Natur…,Nature Geoscience,ORG,ORG
+en,hf,A team from the Max Planck Institute for Meteorology published findings in Natur…,Atlantic Meridional Overturning Circulation,ORG,ORG
+en,hf,A team from the Max Planck Institute for Meteorology published findings in Natur…,North Atlantic,LOC,GPE
+en,hf,A team from the Max Planck Institute for Meteorology published findings in Natur…,Northern Europe,LOC,GPE
+en,hf,A team from the Max Planck Institute for Meteorology published findings in Natur…,US East Coast,LOC,GPE
+en,hf,Atmospheric CO2 concentrations at the Mauna Loa Observatory in Hawaii reached 42…,Atmos,ORG,ORG
+en,hf,Atmospheric CO2 concentrations at the Mauna Loa Observatory in Hawaii reached 42…,CO2,ORG,ORG
+en,hf,Atmospheric CO2 concentrations at the Mauna Loa Observatory in Hawaii reached 42…,Mauna Loa Observatory,ORG,ORG
+en,hf,Atmospheric CO2 concentrations at the Mauna Loa Observatory in Hawaii reached 42…,Hawaii,LOC,GPE
+en,hf,Atmospheric CO2 concentrations at the Mauna Loa Observatory in Hawaii reached 42…,NOAA,ORG,ORG
+en,hf,Researchers from the University of Leeds quantified that global glacier mass los…,University of Leeds,ORG,ORG
+en,hf,Researchers from the University of Leeds quantified that global glacier mass los…,Geophysical Research Letters,ORG,ORG
+en,hf,Researchers from the University of Leeds quantified that global glacier mass los…,Himalaya,LOC,GPE
+en,hf,The World Meteorological Organization reported that global mean sea level rose b…,World Meteorological Organization,ORG,ORG
+en,hf,The World Meteorological Organization reported that global mean sea level rose b…,mean sea level,ORG,ORG
+en,hf,The World Meteorological Organization reported that global mean sea level rose b…,The,ORG,ORG
+en,hf,The World Meteorological Organization reported that global mean sea level rose b…,r,ORG,ORG
+en,hf,The World Meteorological Organization reported that global mean sea level rose b…,expansion of ocean water,ORG,ORG
+en,hf,The World Meteorological Organization reported that global mean sea level rose b…,Cele,PER,PERSON
+en,hf,The World Meteorological Organization reported that global mean sea level rose b…,ste Saulo,PER,PERSON
+en,hf,A study in the Proceedings of the National Academy of Sciences found that permaf…,Proceedings of the National Academy of Sciences,ORG,ORG
+en,hf,A study in the Proceedings of the National Academy of Sciences found that permaf…,Siberia,LOC,GPE
+en,hf,A study in the Proceedings of the National Academy of Sciences found that permaf…,Alaska,LOC,GPE
+en,hf,A study in the Proceedings of the National Academy of Sciences found that permaf…,CO,ORG,ORG
+en,hf,A study in the Proceedings of the National Academy of Sciences found that permaf…,met,ORG,ORG
+en,hf,Scientists at the Potsdam Institute for Climate Impact Research modeled tipping…,Potsdam Institute for Climate Impact Research,ORG,ORG
+en,hf,Scientists at the Potsdam Institute for Climate Impact Research modeled tipping…,Greenland Ice Sheet,LOC,GPE
+en,hf,Scientists at the Potsdam Institute for Climate Impact Research modeled tipping…,West Antarctic Ice Sheet,LOC,GPE
+en,hf,Scientists at the Potsdam Institute for Climate Impact Research modeled tipping…,Atlantic Meridional Overturning Circulation,LOC,GPE
+en,hf,Scientists at the Potsdam Institute for Climate Impact Research modeled tipping…,Science,ORG,ORG
+en,hf,The European Space Agency's Copernicus Climate Change Service reported that Sept…,European Space Agency,ORG,ORG
+en,hf,The European Space Agency's Copernicus Climate Change Service reported that Sept…,Copernicus Climate Change Service,ORG,ORG
+en,hf,The European Space Agency's Copernicus Climate Change Service reported that Sept…,El Nino,LOC,GPE
+en,hf,The European Space Agency's Copernicus Climate Change Service reported that Sept…,Saharan dust aerosol,LOC,GPE
+en,hf,The European Space Agency's Copernicus Climate Change Service reported that Sept…,Antar,LOC,GPE
+en,hf,The European Space Agency's Copernicus Climate Change Service reported that Sept…,ctic,ORG,ORG
+en,hf,The European Space Agency's Copernicus Climate Change Service reported that Sept…,sea ice,LOC,GPE
+en,hf,The European Space Agency's Copernicus Climate Change Service reported that Sept…,Carlo Buontempo,PER,PERSON
+en,hf,Ocean acidification has increased by 30% since 1800 due to absorption of atmosph…,Ocean acid,ORG,ORG
+en,hf,Ocean acidification has increased by 30% since 1800 due to absorption of atmosph…,Annual Review of Marine Science,ORG,ORG
+en,hf,Ocean acidification has increased by 30% since 1800 due to absorption of atmosph…,Southern Ocean,LOC,GPE
+en,hf,Ocean acidification has increased by 30% since 1800 due to absorption of atmosph…,Ar,LOC,GPE
+en,hf,Ocean acidification has increased by 30% since 1800 due to absorption of atmosph…,ctic water,LOC,GPE
+en,hf,"The Dead Sea has lost approximately one-third of its surface area since 1960, wi…",Dead Sea,LOC,GPE
+en,hf,"The Dead Sea has lost approximately one-third of its surface area since 1960, wi…",Jordan River basin,LOC,GPE
+en,hf,"The Dead Sea has lost approximately one-third of its surface area since 1960, wi…",Jordan,LOC,GPE
+en,hf,"The Dead Sea has lost approximately one-third of its surface area since 1960, wi…",West Bank,LOC,GPE
+en,hf,"Mediterranean wildfires in the summer of 2023 burned over 400,000 hectares acros…",Mediterranean,LOC,GPE
+en,hf,"Mediterranean wildfires in the summer of 2023 burned over 400,000 hectares acros…",fire,ORG,ORG
+en,hf,"Mediterranean wildfires in the summer of 2023 burned over 400,000 hectares acros…",Greece,LOC,GPE
+en,hf,"Mediterranean wildfires in the summer of 2023 burned over 400,000 hectares acros…",Turkey,LOC,GPE
+en,hf,"Mediterranean wildfires in the summer of 2023 burned over 400,000 hectares acros…",Algeria,LOC,GPE
+en,hf,"Mediterranean wildfires in the summer of 2023 burned over 400,000 hectares acros…",Tunisia,LOC,GPE
+en,hf,"Mediterranean wildfires in the summer of 2023 burned over 400,000 hectares acros…",Sicily,LOC,GPE
+en,hf,"Mediterranean wildfires in the summer of 2023 burned over 400,000 hectares acros…",European,LOC,GPE
+en,hf,"Mediterranean wildfires in the summer of 2023 burned over 400,000 hectares acros…",Mediterranean,LOC,GPE
+en,hf,"Pacific Island nations including Tuvalu, Kiribati, and the Marshall Islands face…",Pacific Island na,LOC,GPE
+en,hf,"Pacific Island nations including Tuvalu, Kiribati, and the Marshall Islands face…",Tuvalu,LOC,GPE
+en,hf,"Pacific Island nations including Tuvalu, Kiribati, and the Marshall Islands face…",Kiribati,LOC,GPE
+en,hf,"Pacific Island nations including Tuvalu, Kiribati, and the Marshall Islands face…",Marshall Islands,LOC,GPE
+en,hf,"Pacific Island nations including Tuvalu, Kiribati, and the Marshall Islands face…",Marshall Island,LOC,GPE
+en,hf,"Pacific Island nations including Tuvalu, Kiribati, and the Marshall Islands face…",Australia,LOC,GPE
+en,hf,"Flash floods in Derna, Libya in September 2023 killed over 11,000 people and dis…",Flash flood,ORG,ORG
+en,hf,"Flash floods in Derna, Libya in September 2023 killed over 11,000 people and dis…","Derna, Libya",LOC,GPE
+en,hf,"Flash floods in Derna, Libya in September 2023 killed over 11,000 people and dis…",Storm Daniel,ORG,ORG
+en,hf,"Jordan is classified as one of the most water-scarce countries in the world, wit…",Jordan,LOC,GPE
+en,hf,"Jordan is classified as one of the most water-scarce countries in the world, wit…",Jordan Valley,LOC,GPE
+en,hf,"Saharan dust storms have increased in frequency by 25% since 2000, according to…",Sahara,ORG,ORG
+en,hf,"Saharan dust storms have increased in frequency by 25% since 2000, according to…",dust storm,ORG,ORG
+en,hf,"Saharan dust storms have increased in frequency by 25% since 2000, according to…",African Union,ORG,ORG
+en,hf,"Saharan dust storms have increased in frequency by 25% since 2000, according to…",Climate Research Centre,ORG,ORG
+en,hf,"Saharan dust storms have increased in frequency by 25% since 2000, according to…",Mediterranean,LOC,GPE
+en,hf,"Saharan dust storms have increased in frequency by 25% since 2000, according to…",Southern Europe,LOC,GPE
+en,hf,"Saharan dust storms have increased in frequency by 25% since 2000, according to…",Scandinavia,LOC,GPE
+en,hf,"Amman experienced its hottest summer on record in 2023, with temperatures exceed…",Amman,LOC,GPE
+en,hf,"Amman experienced its hottest summer on record in 2023, with temperatures exceed…",Jordan,LOC,GPE
+en,hf,"Amman experienced its hottest summer on record in 2023, with temperatures exceed…",ian Department of Meteorology,ORG,ORG
+en,hf,The IPCC Working Group II report documents that climate change has already reduc…,IPCC Working Group II,ORG,ORG
+en,hf,The IPCC Working Group II report documents that climate change has already reduc…,South Asia,LOC,GPE
+en,hf,The IPCC Working Group II report documents that climate change has already reduc…,mai,ORG,ORG
+en,hf,The IPCC Working Group II report documents that climate change has already reduc…,Sub-Saharan Africa,LOC,GPE
+en,hf,"Hurricane Otis made landfall near Acapulco, Mexico on October 25, 2023 as a Cate…",Hurricane Otis,ORG,ORG
+en,hf,"Hurricane Otis made landfall near Acapulco, Mexico on October 25, 2023 as a Cate…","Acapulco, Mexico",LOC,GPE
+en,hf,"Hurricane Otis made landfall near Acapulco, Mexico on October 25, 2023 as a Cate…",Category 5 storm,ORG,ORG
+en,hf,"Hurricane Otis made landfall near Acapulco, Mexico on October 25, 2023 as a Cate…",tropical storm,ORG,ORG
+en,hf,"Hurricane Otis made landfall near Acapulco, Mexico on October 25, 2023 as a Cate…",Category 5,ORG,ORG
+en,hf,"Hurricane Otis made landfall near Acapulco, Mexico on October 25, 2023 as a Cate…",Eastern Pacific,LOC,GPE
+en,hf,The Sahel region of Africa experienced its worst food crisis in a decade during…,Sahel region,LOC,GPE
+en,hf,The Sahel region of Africa experienced its worst food crisis in a decade during…,Africa,LOC,GPE
+en,hf,The Sahel region of Africa experienced its worst food crisis in a decade during…,Burkina Faso,LOC,GPE
+en,hf,The Sahel region of Africa experienced its worst food crisis in a decade during…,Mali,LOC,GPE
+en,hf,The Sahel region of Africa experienced its worst food crisis in a decade during…,Niger,LOC,GPE
+en,hf,The Sahel region of Africa experienced its worst food crisis in a decade during…,Chad,LOC,GPE
+en,hf,The Sahel region of Africa experienced its worst food crisis in a decade during…,World Food Programme,ORG,ORG
+en,hf,Glacial lake outburst floods in the Himalayas have increased by 10 times since 1…,G,ORG,ORG
+en,hf,Glacial lake outburst floods in the Himalayas have increased by 10 times since 1…,lake outburst,ORG,ORG
+en,hf,Glacial lake outburst floods in the Himalayas have increased by 10 times since 1…,Himalayas,LOC,GPE
+en,hf,Glacial lake outburst floods in the Himalayas have increased by 10 times since 1…,"Sikkim, India",LOC,GPE
+en,hf,Glacial lake outburst floods in the Himalayas have increased by 10 times since 1…,Teesta III hydropower dam,ORG,ORG
+en,hf,Glacial lake outburst floods in the Himalayas have increased by 10 times since 1…,Hindu Kush Himalaya region,LOC,GPE
+en,hf,Coral reef ecosystems that support the livelihoods of approximately 500 million…,Coral reef ecosystem,LOC,GPE
+en,hf,Coral reef ecosystems that support the livelihoods of approximately 500 million…,Caribbean,LOC,GPE
+en,hf,"Jordan's Disi Water Conveyance Project, completed in 2013 at a cost of $990 mill…",Jordan,LOC,GPE
+en,hf,"Jordan's Disi Water Conveyance Project, completed in 2013 at a cost of $990 mill…",Disi Water Conveyance Project,ORG,ORG
+en,hf,"Jordan's Disi Water Conveyance Project, completed in 2013 at a cost of $990 mill…",Disi aquifer,LOC,GPE
+en,hf,"Jordan's Disi Water Conveyance Project, completed in 2013 at a cost of $990 mill…",Amman,LOC,GPE
+en,hf,"Jordan's Disi Water Conveyance Project, completed in 2013 at a cost of $990 mill…",Aqaba,LOC,GPE
+en,hf,The Kingdom of Jordan inaugurated a 200-megawatt solar power plant in Mafraq in…,Kingdom,ORG,ORG
+en,hf,The Kingdom of Jordan inaugurated a 200-megawatt solar power plant in Mafraq in…,of Jordan,LOC,GPE
+en,hf,The Kingdom of Jordan inaugurated a 200-megawatt solar power plant in Mafraq in…,Mafraq,LOC,GPE
+en,hf,The Kingdom of Jordan inaugurated a 200-megawatt solar power plant in Mafraq in…,Jordan,LOC,GPE
+en,hf,The Kingdom of Jordan inaugurated a 200-megawatt solar power plant in Mafraq in…,European Bank for Reconstruction and Development,ORG,ORG
+en,hf,Singapore's national adaptation strategy includes a $72 billion investment over…,Singapore,LOC,GPE
+en,hf,Singapore's national adaptation strategy includes a $72 billion investment over…,Tuas Nexus,ORG,ORG
+en,hf,Singapore's national adaptation strategy includes a $72 billion investment over…,integrated waste and water treatment facility,ORG,ORG
+en,hf,UNEP's Adaptation Gap Report 2023 found that adaptation finance needs in develop…,UNEP,ORG,ORG
+en,hf,UNEP's Adaptation Gap Report 2023 found that adaptation finance needs in develop…,Adaptation Gap Report,ORG,ORG
+en,hf,UNEP's Adaptation Gap Report 2023 found that adaptation finance needs in develop…,countries,LOC,GPE
+en,hf,"The Netherlands' Room for the River program, completed in 2019 at a cost of 2.3…",Netherlands,LOC,GPE
+en,hf,"The Netherlands' Room for the River program, completed in 2019 at a cost of 2.3…",Room for the River program,ORG,ORG
+en,hf,"The Netherlands' Room for the River program, completed in 2019 at a cost of 2.3…",Rhine,LOC,GPE
+en,hf,"The Netherlands' Room for the River program, completed in 2019 at a cost of 2.3…",Meuse,LOC,GPE
+en,hf,"The Netherlands' Room for the River program, completed in 2019 at a cost of 2.3…",IJssel river,LOC,GPE
+en,hf,"The Netherlands' Room for the River program, completed in 2019 at a cost of 2.3…",Europe,LOC,GPE
+en,hf,Kenya's Great Green Wall initiative has planted over 15 million trees along a 40…,Kenya,LOC,GPE
+en,hf,Kenya's Great Green Wall initiative has planted over 15 million trees along a 40…,Great Green Wall,ORG,ORG
+en,hf,Kenya's Great Green Wall initiative has planted over 15 million trees along a 40…,World Bank,ORG,ORG
+en,hf,"Bangladesh's Cyclone Preparedness Programme, established in 1972 and expanded wi…",Bangladesh,LOC,GPE
+en,hf,"Bangladesh's Cyclone Preparedness Programme, established in 1972 and expanded wi…",Cyclone Preparedness Programme,ORG,ORG
+en,hf,"Bangladesh's Cyclone Preparedness Programme, established in 1972 and expanded wi…",Red Cross,ORG,ORG
+en,hf,"Abu Dhabi's Masdar City, a planned sustainable urban development, integrates pas…",Abu Dhabi,LOC,GPE
+en,hf,"Abu Dhabi's Masdar City, a planned sustainable urban development, integrates pas…",Masdar City,ORG,ORG
+en,hf,"Abu Dhabi's Masdar City, a planned sustainable urban development, integrates pas…",International Renewable Energy Agency,ORG,ORG
+en,hf,"The city of Amman launched its Climate Action Plan in 2021, targeting a 40% redu…",city of Amman,LOC,GPE
+en,hf,"The city of Amman launched its Climate Action Plan in 2021, targeting a 40% redu…",Climate Action Plan,ORG,ORG
+en,hf,"The city of Amman launched its Climate Action Plan in 2021, targeting a 40% redu…",bus rapid transit system,ORG,ORG
+en,hf,"The city of Amman launched its Climate Action Plan in 2021, targeting a 40% redu…",C40 Cities Climate Leadership Group,ORG,ORG
+en,hf,"Israel's Sorek B desalination plant, scheduled for completion in 2025, will prod…",Israel,LOC,GPE
+en,hf,"Israel's Sorek B desalination plant, scheduled for completion in 2025, will prod…",Sorek B desalination plant,ORG,ORG
+en,hf,"Israel's Sorek B desalination plant, scheduled for completion in 2025, will prod…",Israel,LOC,GPE
+en,hf,"Costa Rica achieved 99.5% renewable electricity generation in 2023, drawing on h…",Costa Rica,LOC,GPE
+en,hf,"Costa Rica achieved 99.5% renewable electricity generation in 2023, drawing on h…",Costa Rica,LOC,GPE
+en,hf,"Costa Rica achieved 99.5% renewable electricity generation in 2023, drawing on h…",National Decarbonization Plan,ORG,ORG
+en,hf,The African Development Bank's Desert to Power initiative aims to install 10 gig…,African Development Bank,ORG,ORG
+en,hf,The African Development Bank's Desert to Power initiative aims to install 10 gig…,s,ORG,ORG
+en,hf,The African Development Bank's Desert to Power initiative aims to install 10 gig…,Desert to Power,ORG,ORG
+en,hf,The African Development Bank's Desert to Power initiative aims to install 10 gig…,Sahel,LOC,GPE
+en,hf,India's updated Nationally Determined Contribution pledges to achieve 50% cumula…,India,LOC,GPE
+en,hf,India's updated Nationally Determined Contribution pledges to achieve 50% cumula…,Nationally Determined Contribution,ORG,ORG
+en,hf,India's updated Nationally Determined Contribution pledges to achieve 50% cumula…,Prime Minister,ORG,ORG
+en,hf,India's updated Nationally Determined Contribution pledges to achieve 50% cumula…,Narendra Modi,PER,PERSON
+en,hf,India's updated Nationally Determined Contribution pledges to achieve 50% cumula…,COP26,ORG,ORG
+en,hf,India's updated Nationally Determined Contribution pledges to achieve 50% cumula…,Glasgow,LOC,GPE
+en,hf,"The Loss and Damage Fund, established at COP27 in Sharm el-Sheikh and operationa…",Sharm el-Sheikh,LOC,GPE
+en,hf,"The Loss and Damage Fund, established at COP27 in Sharm el-Sheikh and operationa…",Germany,LOC,GPE
+en,hf,"The Loss and Damage Fund, established at COP27 in Sharm el-Sheikh and operationa…",UAE,LOC,GPE
+en,hf,"The Loss and Damage Fund, established at COP27 in Sharm el-Sheikh and operationa…",United Kingdom,LOC,GPE
+en,hf,Brazil's Ministry of Environment and Climate Change announced in August 2023 tha…,Brazil,LOC,GPE
+en,hf,Brazil's Ministry of Environment and Climate Change announced in August 2023 tha…,Ministry of Environment and Climate Change,ORG,ORG
+en,hf,Brazil's Ministry of Environment and Climate Change announced in August 2023 tha…,Amazon deforestation,LOC,GPE
+en,hf,Brazil's Ministry of Environment and Climate Change announced in August 2023 tha…,President,ORG,ORG
+en,hf,Brazil's Ministry of Environment and Climate Change announced in August 2023 tha…,Lula da Silva,PER,PERSON
+en,hf,Brazil's Ministry of Environment and Climate Change announced in August 2023 tha…,Amazon Fund,ORG,ORG
+en,hf,Brazil's Ministry of Environment and Climate Change announced in August 2023 tha…,Norway,LOC,GPE
+en,hf,Brazil's Ministry of Environment and Climate Change announced in August 2023 tha…,Germany,LOC,GPE
+en,hf,The International Energy Agency's Net Zero by 2050 roadmap states that no new oi…,International Energy Agency,ORG,ORG
+en,hf,The International Energy Agency's Net Zero by 2050 roadmap states that no new oi…,Net Zero,ORG,ORG
+en,hf,The International Energy Agency's Net Zero by 2050 roadmap states that no new oi…,Fatih Birol,PER,PERSON
+ar,hf,أصدرت الهيئة الحكومية الدولية المعنية بتغير المناخ تقريرها التجميعي السادس في ما…,الهيئة الحكومية الدولية المعنية بتغير المناخ,ORG,ORG
+ar,hf,وقّع الأردن اتفاقية شراكة مع البنك الدولي في يونيو 2024 لتمويل مشاريع التكيف مع…,الأردن,LOC,GPE
+ar,hf,وقّع الأردن اتفاقية شراكة مع البنك الدولي في يونيو 2024 لتمويل مشاريع التكيف مع…,البنك الدولي,ORG,ORG
+ar,hf,وقّع الأردن اتفاقية شراكة مع البنك الدولي في يونيو 2024 لتمويل مشاريع التكيف مع…,وادي الأردن,LOC,GPE
+ar,hf,وقّع الأردن اتفاقية شراكة مع البنك الدولي في يونيو 2024 لتمويل مشاريع التكيف مع…,البيئة الأردن,PER,PERSON
+ar,hf,في مؤتمر الأطراف الثامن والعشرين المنعقد في دبي، اتفقت الدول على التحول بعيداً ع…,مؤتمر الأطراف الثامن والعشرين,ORG,ORG
+ar,hf,في مؤتمر الأطراف الثامن والعشرين المنعقد في دبي، اتفقت الدول على التحول بعيداً ع…,دبي,LOC,GPE
+ar,hf,أعلنت منظمة الأغذية والزراعة أن 735 مليون شخص عانوا من الجوع المزمن في عام 2022،…,منظمة الأغذية والزراعة,ORG,ORG
+ar,hf,أعلنت منظمة الأغذية والزراعة أن 735 مليون شخص عانوا من الجوع المزمن في عام 2022،…,المناخ,LOC,GPE
+ar,hf,اعتمدت الأمم المتحدة إطار كونمينغ-مونتريال العالمي للتنوع البيولوجي في ديسمبر 20…,الأمم المتحدة,ORG,ORG
+ar,hf,اعتمدت الأمم المتحدة إطار كونمينغ-مونتريال العالمي للتنوع البيولوجي في ديسمبر 20…,كونمينغ-مونتريال العالمي للتنوع البيولوجي,ORG,ORG
+ar,hf,أطلق الاتحاد الأوروبي آلية تعديل حدود الكربون في أكتوبر 2023، والتي تلزم المستور…,الاتحاد الأوروبي,ORG,ORG
+ar,hf,أطلق الاتحاد الأوروبي آلية تعديل حدود الكربون في أكتوبر 2023، والتي تلزم المستور…,تعديل,ORG,ORG
+ar,hf,أطلق الاتحاد الأوروبي آلية تعديل حدود الكربون في أكتوبر 2023، والتي تلزم المستور…,حدود الكربون,ORG,ORG
+ar,hf,صادق البرلمان الأردني على قانون الطاقة المتجددة وكفاءة الطاقة في ديسمبر 2023، وا…,البرلمان الأردني,ORG,ORG
+ar,hf,صادق البرلمان الأردني على قانون الطاقة المتجددة وكفاءة الطاقة في ديسمبر 2023، وا…,قانون الطاقة المتجددة وكفاءة الطاقة,ORG,ORG
+ar,hf,صادق البرلمان الأردني على قانون الطاقة المتجددة وكفاءة الطاقة في ديسمبر 2023، وا…,البنك المركزي الأردني,ORG,ORG
+ar,hf,أكد باحثون في معهد غودارد لدراسات الفضاء التابع لوكالة ناسا أن عام 2023 كان الأك…,معهد غودارد لدراسات الفضاء,ORG,ORG
+ar,hf,أكد باحثون في معهد غودارد لدراسات الفضاء التابع لوكالة ناسا أن عام 2023 كان الأك…,ناسا,ORG,ORG
+ar,hf,أكد باحثون في معهد غودارد لدراسات الفضاء التابع لوكالة ناسا أن عام 2023 كان الأك…,جنوب أوروبا,LOC,GPE
+ar,hf,أكد باحثون في معهد غودارد لدراسات الفضاء التابع لوكالة ناسا أن عام 2023 كان الأك…,شمال أفريقيا,LOC,GPE
+ar,hf,أكد باحثون في معهد غودارد لدراسات الفضاء التابع لوكالة ناسا أن عام 2023 كان الأك…,شرق الأوسط,LOC,GPE
+ar,hf,كشفت دراسة نُشرت في مجلة ساينس أن الغطاء الجليدي في غرينلاند فقد حوالي 270 مليار…,ساينس,ORG,ORG
+ar,hf,كشفت دراسة نُشرت في مجلة ساينس أن الغطاء الجليدي في غرينلاند فقد حوالي 270 مليار…,ال,LOC,GPE
+ar,hf,كشفت دراسة نُشرت في مجلة ساينس أن الغطاء الجليدي في غرينلاند فقد حوالي 270 مليار…,غطاء الجليدي,LOC,GPE
+ar,hf,كشفت دراسة نُشرت في مجلة ساينس أن الغطاء الجليدي في غرينلاند فقد حوالي 270 مليار…,غرينلاند,LOC,GPE
+ar,hf,كشفت دراسة نُشرت في مجلة ساينس أن الغطاء الجليدي في غرينلاند فقد حوالي 270 مليار…,سطح البحر,ORG,ORG
+ar,hf,بلغ تركيز ثاني أكسيد الكربون في الغلاف الجوي 424 جزءاً في المليون في مايو 2024 و…,ث,ORG,ORG
+ar,hf,بلغ تركيز ثاني أكسيد الكربون في الغلاف الجوي 424 جزءاً في المليون في مايو 2024 و…,اني أكسيد الكربون,ORG,ORG
+ar,hf,بلغ تركيز ثاني أكسيد الكربون في الغلاف الجوي 424 جزءاً في المليون في مايو 2024 و…,لاف,ORG,ORG
+ar,hf,بلغ تركيز ثاني أكسيد الكربون في الغلاف الجوي 424 جزءاً في المليون في مايو 2024 و…,للإدارة الوطنية للمحيطات والغلاف الجوي,ORG,ORG
+ar,hf,بلغ تركيز ثاني أكسيد الكربون في الغلاف الجوي 424 جزءاً في المليون في مايو 2024 و…,الثورة الصناعية,ORG,ORG
+ar,hf,وثّق علماء الأحياء البحرية حدث ابيضاض مرجاني جماعي رابع في الحيد المرجاني العظيم…,الأحياء البحرية,ORG,ORG
+ar,hf,وثّق علماء الأحياء البحرية حدث ابيضاض مرجاني جماعي رابع في الحيد المرجاني العظيم…,الحيد المرجاني العظيم,LOC,GPE
+ar,hf,أظهرت دراسة نشرها معهد بوتسدام لأبحاث تأثير المناخ أن تجاوز عتبة 1.5 درجة مئوية…,معهد بوتسدام لأبحاث,ORG,ORG
+ar,hf,أظهرت دراسة نشرها معهد بوتسدام لأبحاث تأثير المناخ أن تجاوز عتبة 1.5 درجة مئوية…,الغطاء الجليدي,LOC,GPE
+ar,hf,أظهرت دراسة نشرها معهد بوتسدام لأبحاث تأثير المناخ أن تجاوز عتبة 1.5 درجة مئوية…,غرينلاند,LOC,GPE
+ar,hf,أظهرت دراسة نشرها معهد بوتسدام لأبحاث تأثير المناخ أن تجاوز عتبة 1.5 درجة مئوية…,القارة القطبية الجنوبية,LOC,GPE
+ar,hf,أظهرت دراسة نشرها معهد بوتسدام لأبحاث تأثير المناخ أن تجاوز عتبة 1.5 درجة مئوية…,التربة الصقيعية,LOC,GPE
+ar,hf,أظهرت دراسة نشرها معهد بوتسدام لأبحاث تأثير المناخ أن تجاوز عتبة 1.5 درجة مئوية…,سيبيريا,LOC,GPE
+ar,hf,سجلت المنظمة العالمية للأرصاد الجوية ارتفاعاً في مستوى سطح البحر العالمي بمقدار…,المنظمة العالمية للأرصاد الجوية,ORG,ORG
+ar,hf,سجلت المنظمة العالمية للأرصاد الجوية ارتفاعاً في مستوى سطح البحر العالمي بمقدار…,مستوى سطح البحر العالمي,ORG,ORG
+ar,hf,أظهرت بيانات القمر الاصطناعي كوبرنيكوس أن سبتمبر 2023 كان أكثر دفئاً بمقدار 1.75…,القمر الاصطناعي كوبرنيكوس,ORG,ORG
+ar,hf,أظهرت بيانات القمر الاصطناعي كوبرنيكوس أن سبتمبر 2023 كان أكثر دفئاً بمقدار 1.75…,الثورة الصناعية,ORG,ORG
+ar,hf,أظهرت بيانات القمر الاصطناعي كوبرنيكوس أن سبتمبر 2023 كان أكثر دفئاً بمقدار 1.75…,ظاهر,LOC,GPE
+ar,hf,أظهرت بيانات القمر الاصطناعي كوبرنيكوس أن سبتمبر 2023 كان أكثر دفئاً بمقدار 1.75…,النينو,LOC,GPE
+ar,hf,أظهرت بيانات القمر الاصطناعي كوبرنيكوس أن سبتمبر 2023 كان أكثر دفئاً بمقدار 1.75…,صحراء الكبرى,LOC,GPE
+ar,hf,أظهرت بيانات القمر الاصطناعي كوبرنيكوس أن سبتمبر 2023 كان أكثر دفئاً بمقدار 1.75…,القارة القطبية الجنوبية,LOC,GPE
+ar,hf,قدّر مشروع الكربون العالمي أن إجمالي انبعاثات ثاني أكسيد الكربون من الوقود الأحف…,مشروع الكربون العالمي,ORG,ORG
+ar,hf,قدّر مشروع الكربون العالمي أن إجمالي انبعاثات ثاني أكسيد الكربون من الوقود الأحف…,ثاني أكسيد الكربون,ORG,ORG
+ar,hf,قدّر مشروع الكربون العالمي أن إجمالي انبعاثات ثاني أكسيد الكربون من الوقود الأحف…,الهند,LOC,GPE
+ar,hf,قدّر مشروع الكربون العالمي أن إجمالي انبعاثات ثاني أكسيد الكربون من الوقود الأحف…,ين,LOC,GPE
+ar,hf,فقد البحر الميت نحو ثلث مساحته السطحية منذ عام 1960، حيث ينخفض مستوى المياه بأكث…,البحر الميت,LOC,GPE
+ar,hf,فقد البحر الميت نحو ثلث مساحته السطحية منذ عام 1960، حيث ينخفض مستوى المياه بأكث…,نهر الأردن,LOC,GPE
+ar,hf,شهدت عمّان صيفها الأكثر حرارة على الإطلاق في عام 2023، حيث تجاوزت درجات الحرارة…,دائرة الأرصاد الجوية الأردنية,ORG,ORG
+ar,hf,يُصنّف الأردن من أكثر البلدان شحاً في المياه عالمياً، حيث يبلغ نصيب الفرد من الم…,الأردن,LOC,GPE
+ar,hf,يُصنّف الأردن من أكثر البلدان شحاً في المياه عالمياً، حيث يبلغ نصيب الفرد من الم…,وادي الأردن,LOC,GPE
+ar,hf,"تسببت الفيضانات المفاجئة في درنة بليبيا في سبتمبر 2023 في مقتل أكثر من 11,000 شخ…",درنة بليبيا,LOC,GPE
+ar,hf,"تسببت الفيضانات المفاجئة في درنة بليبيا في سبتمبر 2023 في مقتل أكثر من 11,000 شخ…",دان,PER,PERSON
+ar,hf,حذّر تقرير الهيئة الحكومية الدولية المعنية بتغير المناخ من أن تغير المناخ قد خفض…,الهيئة الحكومية الدولية,ORG,ORG
+ar,hf,حذّر تقرير الهيئة الحكومية الدولية المعنية بتغير المناخ من أن تغير المناخ قد خفض…,بتغير المناخ,ORG,ORG
+ar,hf,حذّر تقرير الهيئة الحكومية الدولية المعنية بتغير المناخ من أن تغير المناخ قد خفض…,جنوب آسيا,LOC,GPE
+ar,hf,حذّر تقرير الهيئة الحكومية الدولية المعنية بتغير المناخ من أن تغير المناخ قد خفض…,أفريقيا جنوب الصحراء,LOC,GPE
+ar,hf,ازدادت العواصف الرملية القادمة من الصحراء الكبرى بنسبة 25% منذ عام 2000. وتحمل ه…,الصحراء الكبرى,LOC,GPE
+ar,hf,ازدادت العواصف الرملية القادمة من الصحراء الكبرى بنسبة 25% منذ عام 2000. وتحمل ه…,البحر الأبيض المتوسط,LOC,GPE
+ar,hf,ازدادت العواصف الرملية القادمة من الصحراء الكبرى بنسبة 25% منذ عام 2000. وتحمل ه…,جنوب أوروبا,LOC,GPE
+ar,hf,ازدادت العواصف الرملية القادمة من الصحراء الكبرى بنسبة 25% منذ عام 2000. وتحمل ه…,شمال الدول الإسكندنافية,LOC,GPE
+ar,hf,تواجه دول جزر المحيط الهادئ بما فيها توفالو وكيريباتي وجزر مارشال تهديدات وجودية…,جزر المحيط الهادئ,LOC,GPE
+ar,hf,تواجه دول جزر المحيط الهادئ بما فيها توفالو وكيريباتي وجزر مارشال تهديدات وجودية…,توفالو,LOC,GPE
+ar,hf,تواجه دول جزر المحيط الهادئ بما فيها توفالو وكيريباتي وجزر مارشال تهديدات وجودية…,كيريباتي,LOC,GPE
+ar,hf,تواجه دول جزر المحيط الهادئ بما فيها توفالو وكيريباتي وجزر مارشال تهديدات وجودية…,وج,LOC,GPE
+ar,hf,تواجه دول جزر المحيط الهادئ بما فيها توفالو وكيريباتي وجزر مارشال تهديدات وجودية…,زر مارشال,LOC,GPE
+ar,hf,تواجه دول جزر المحيط الهادئ بما فيها توفالو وكيريباتي وجزر مارشال تهديدات وجودية…,جز,LOC,GPE
+ar,hf,تواجه دول جزر المحيط الهادئ بما فيها توفالو وكيريباتي وجزر مارشال تهديدات وجودية…,مارشال,LOC,GPE
+ar,hf,تدهورت جودة الهواء في عمّان بشكل كبير خلال موجة الحر الصيفية لعام 2023، حيث تجاو…,عم,LOC,GPE
+ar,hf,تدهورت جودة الهواء في عمّان بشكل كبير خلال موجة الحر الصيفية لعام 2023، حيث تجاو…,ان,LOC,GPE
+ar,hf,تدهورت جودة الهواء في عمّان بشكل كبير خلال موجة الحر الصيفية لعام 2023، حيث تجاو…,موجة الحر الصيفية لعام 2023,ORG,ORG
+ar,hf,تدهورت جودة الهواء في عمّان بشكل كبير خلال موجة الحر الصيفية لعام 2023، حيث تجاو…,لم,ORG,ORG
+ar,hf,تدهورت جودة الهواء في عمّان بشكل كبير خلال موجة الحر الصيفية لعام 2023، حيث تجاو…,نظم,ORG,ORG
+ar,hf,تدهورت جودة الهواء في عمّان بشكل كبير خلال موجة الحر الصيفية لعام 2023، حيث تجاو…,ة الصحة العالمية,ORG,ORG
+ar,hf,تدهورت جودة الهواء في عمّان بشكل كبير خلال موجة الحر الصيفية لعام 2023، حيث تجاو…,وزارة الصحة,ORG,ORG
+ar,hf,"التهمت حرائق الغابات في حوض البحر الأبيض المتوسط صيف 2023 أكثر من 400,000 هكتار…",حوض البحر الأبيض المتوسط,LOC,GPE
+ar,hf,"التهمت حرائق الغابات في حوض البحر الأبيض المتوسط صيف 2023 أكثر من 400,000 هكتار…",اليونان,LOC,GPE
+ar,hf,"التهمت حرائق الغابات في حوض البحر الأبيض المتوسط صيف 2023 أكثر من 400,000 هكتار…",وترك,LOC,GPE
+ar,hf,"التهمت حرائق الغابات في حوض البحر الأبيض المتوسط صيف 2023 أكثر من 400,000 هكتار…",يا,LOC,GPE
+ar,hf,"التهمت حرائق الغابات في حوض البحر الأبيض المتوسط صيف 2023 أكثر من 400,000 هكتار…",جز,LOC,GPE
+ar,hf,"التهمت حرائق الغابات في حوض البحر الأبيض المتوسط صيف 2023 أكثر من 400,000 هكتار…",ائر,LOC,GPE
+ar,hf,"التهمت حرائق الغابات في حوض البحر الأبيض المتوسط صيف 2023 أكثر من 400,000 هكتار…",تون,LOC,GPE
+ar,hf,"التهمت حرائق الغابات في حوض البحر الأبيض المتوسط صيف 2023 أكثر من 400,000 هكتار…",س,LOC,GPE
+ar,hf,"التهمت حرائق الغابات في حوض البحر الأبيض المتوسط صيف 2023 أكثر من 400,000 هكتار…",أو,LOC,GPE
+ar,hf,"التهمت حرائق الغابات في حوض البحر الأبيض المتوسط صيف 2023 أكثر من 400,000 هكتار…",تشريد,LOC,GPE
+ar,hf,افتتحت المملكة الأردنية الهاشمية محطة طاقة شمسية بقدرة 200 ميغاواط في المفرق في…,المملكة الأردنية,LOC,GPE
+ar,hf,افتتحت المملكة الأردنية الهاشمية محطة طاقة شمسية بقدرة 200 ميغاواط في المفرق في…,الهاشمية,ORG,ORG
+ar,hf,افتتحت المملكة الأردنية الهاشمية محطة طاقة شمسية بقدرة 200 ميغاواط في المفرق في…,محطة طاقة شمسية,ORG,ORG
+ar,hf,افتتحت المملكة الأردنية الهاشمية محطة طاقة شمسية بقدرة 200 ميغاواط في المفرق في…,المفرق,LOC,GPE
+ar,hf,افتتحت المملكة الأردنية الهاشمية محطة طاقة شمسية بقدرة 200 ميغاواط في المفرق في…,الأردن,LOC,GPE
+ar,hf,أطلقت مدينة عمّان خطة العمل المناخي في عام 2021 بهدف خفض انبعاثات غازات الاحتباس…,مدينة عمّان,LOC,GPE
+ar,hf,يوفر مشروع نقل مياه الديسي في الأردن 100 مليون متر مكعب من المياه سنوياً إلى عمّ…,مشروع نقل مياه الديسي,ORG,ORG
+ar,hf,يوفر مشروع نقل مياه الديسي في الأردن 100 مليون متر مكعب من المياه سنوياً إلى عمّ…,الأردن,LOC,GPE
+ar,hf,يوفر مشروع نقل مياه الديسي في الأردن 100 مليون متر مكعب من المياه سنوياً إلى عمّ…,عمّان,LOC,GPE
+ar,hf,يوفر مشروع نقل مياه الديسي في الأردن 100 مليون متر مكعب من المياه سنوياً إلى عمّ…,قبة,LOC,GPE
+ar,hf,حققت كوستاريكا نسبة 99.5% من توليد الكهرباء من مصادر متجددة في عام 2023، مستفيدة…,كوستاريكا,LOC,GPE
+ar,hf,حققت كوستاريكا نسبة 99.5% من توليد الكهرباء من مصادر متجددة في عام 2023، مستفيدة…,الخط,ORG,ORG
+ar,hf,حققت كوستاريكا نسبة 99.5% من توليد الكهرباء من مصادر متجددة في عام 2023، مستفيدة…,إزالة الكربون,ORG,ORG
+ar,hf,تهدف مبادرة بنك التنمية الأفريقي 'من الصحراء إلى الطاقة' إلى تركيب 10 غيغاواط من…,مبادرة بنك التنمية الأفريقي,ORG,ORG
+ar,hf,تهدف مبادرة بنك التنمية الأفريقي 'من الصحراء إلى الطاقة' إلى تركيب 10 غيغاواط من…,منطقة الساحل,LOC,GPE
+ar,hf,أنشأ مخيم الأزرق للاجئين في الأردن أول محطة طاقة شمسية في مخيم للاجئين في العالم…,مخيم الأزرق للاجئين في,ORG,ORG
+ar,hf,أنشأ مخيم الأزرق للاجئين في الأردن أول محطة طاقة شمسية في مخيم للاجئين في العالم…,الأردن,LOC,GPE
+ar,hf,أنشأ مخيم الأزرق للاجئين في الأردن أول محطة طاقة شمسية في مخيم للاجئين في العالم…,اقة شمس,ORG,ORG
+ar,hf,أنشأ مخيم الأزرق للاجئين في الأردن أول محطة طاقة شمسية في مخيم للاجئين في العالم…,في,ORG,ORG
+ar,hf,أنشأ مخيم الأزرق للاجئين في الأردن أول محطة طاقة شمسية في مخيم للاجئين في العالم…,مخيم للاجئين في العالم,ORG,ORG
+ar,hf,أنشأ مخيم الأزرق للاجئين في الأردن أول محطة طاقة شمسية في مخيم للاجئين في العالم…,المفوضية السامية للأمم المتحدة لشؤون اللاجئين,ORG,ORG
+ar,hf,طوّرت هولندا برنامج 'مساحة للنهر' الذي أعاد تصميم 34 موقعاً على طول أنهار الراين…,هولندا,LOC,GPE
+ar,hf,طوّرت هولندا برنامج 'مساحة للنهر' الذي أعاد تصميم 34 موقعاً على طول أنهار الراين…,أوروبا,LOC,GPE
+ar,hf,يُعد مجمع نور ورزازات للطاقة الشمسية المركزة في المغرب من أكبر المحطات في العالم…,مجمع نور ورزازات للطاقة الشمسية,ORG,ORG
+ar,hf,يُعد مجمع نور ورزازات للطاقة الشمسية المركزة في المغرب من أكبر المحطات في العالم…,المغرب,LOC,GPE
+ar,hf,يُعد مجمع نور ورزازات للطاقة الشمسية المركزة في المغرب من أكبر المحطات في العالم…,المغرب,LOC,GPE
+ar,hf,يُعد مجمع نور ورزازات للطاقة الشمسية المركزة في المغرب من أكبر المحطات في العالم…,ث,ORG,ORG
+ar,hf,يُعد مجمع نور ورزازات للطاقة الشمسية المركزة في المغرب من أكبر المحطات في العالم…,اني أكسيد الكربون,ORG,ORG
+ar,hf,تتضمن استراتيجية التكيف الوطنية لسنغافورة استثماراً بقيمة 72 مليار دولار على مدى…,استراتيجية التكيف الوطنية لسنغافورة,ORG,ORG
+ar,hf,أعطت خطة التكيف الوطنية المصرية الأولوية لدلتا النيل، حيث تواجه 50% من الأراضي ا…,خطة التكيف الوطنية المصرية,ORG,ORG
+ar,hf,أعطت خطة التكيف الوطنية المصرية الأولوية لدلتا النيل، حيث تواجه 50% من الأراضي ا…,ل,LOC,GPE
+ar,hf,أعطت خطة التكيف الوطنية المصرية الأولوية لدلتا النيل، حيث تواجه 50% من الأراضي ا…,تا النيل,LOC,GPE
+ar,hf,زرعت مبادرة السور الأخضر العظيم في كينيا أكثر من 15 مليون شجرة على طول ممر بطول…,ال,ORG,ORG
+ar,hf,زرعت مبادرة السور الأخضر العظيم في كينيا أكثر من 15 مليون شجرة على طول ممر بطول…,سور الأخضر العظيم,ORG,ORG
+ar,hf,زرعت مبادرة السور الأخضر العظيم في كينيا أكثر من 15 مليون شجرة على طول ممر بطول…,كينيا,LOC,GPE
+ar,hf,زرعت مبادرة السور الأخضر العظيم في كينيا أكثر من 15 مليون شجرة على طول ممر بطول…,البلاد,LOC,GPE
+ar,hf,أطلقت مدينة المدينة المنورة مبادرة التبريد الحضري في عام 2023 باستخدام أسطح طرق…,مدينة المدينة المنورة,LOC,GPE
+ar,hf,أطلقت مدينة المدينة المنورة مبادرة التبريد الحضري في عام 2023 باستخدام أسطح طرق…,التبريد الحضري,ORG,ORG
+ar,hf,أطلقت مدينة المدينة المنورة مبادرة التبريد الحضري في عام 2023 باستخدام أسطح طرق…,منطقة الحج المركزية,ORG,ORG
+ar,hf,أطلقت مدينة المدينة المنورة مبادرة التبريد الحضري في عام 2023 باستخدام أسطح طرق…,المملكة العربية السعودية,LOC,GPE
+ar,hf,أظهرت دراسة نُشرت في مجلة نيتشر كوميونيكيشنز أن القطب الشمالي قد يشهد أول صيف خا…,نيتشر كوميونيكيشنز,ORG,ORG
+ar,hf,"بلغ تركيز الميثان في الغلاف الجوي 1,923 جزءاً في المليار في عام 2023، أي أكثر من…",لاف,ORG,ORG
+ar,hf,"بلغ تركيز الميثان في الغلاف الجوي 1,923 جزءاً في المليار في عام 2023، أي أكثر من…",الثورة الصناعية,ORG,ORG
+ar,hf,"بلغ تركيز الميثان في الغلاف الجوي 1,923 جزءاً في المليار في عام 2023، أي أكثر من…",القمر الاصطناعي,ORG,ORG
+ar,hf,"بلغ تركيز الميثان في الغلاف الجوي 1,923 جزءاً في المليار في عام 2023، أي أكثر من…",ميثان سات,ORG,ORG
+ar,hf,بلغت الخسائر الاقتصادية الناجمة عن الكوارث المناخية في الشرق الأوسط وشمال أفريقي…,الشرق الأوسط,LOC,GPE
+ar,hf,بلغت الخسائر الاقتصادية الناجمة عن الكوارث المناخية في الشرق الأوسط وشمال أفريقي…,شمال أفريقيا,LOC,GPE
+ar,hf,بلغت الخسائر الاقتصادية الناجمة عن الكوارث المناخية في الشرق الأوسط وشمال أفريقي…,ليبيا,LOC,GPE
+ar,hf,بلغت الخسائر الاقتصادية الناجمة عن الكوارث المناخية في الشرق الأوسط وشمال أفريقي…,العراق,LOC,GPE
+ar,hf,بلغت الخسائر الاقتصادية الناجمة عن الكوارث المناخية في الشرق الأوسط وشمال أفريقي…,وريا,LOC,GPE
+ar,hf,بلغت الخسائر الاقتصادية الناجمة عن الكوارث المناخية في الشرق الأوسط وشمال أفريقي…,الخليج العربي,LOC,GPE
+ar,hf,يهدد تغير المناخ قطاع الزراعة في الأردن الذي يعتمد على مياه الأمطار بنسبة 85%. و…,الأردن,LOC,GPE
+ar,hf,يهدد تغير المناخ قطاع الزراعة في الأردن الذي يعتمد على مياه الأمطار بنسبة 85%. و…,و,LOC,GPE
+ar,hf,يهدد تغير المناخ قطاع الزراعة في الأردن الذي يعتمد على مياه الأمطار بنسبة 85%. و…,ادي الأردن,LOC,GPE
+ar,hf,وثّق تقرير صندوق المناخ الأخضر الموافقة على 1.2 مليار دولار من التمويل الجديد لل…,صندوق المناخ الأخضر,ORG,ORG
+ar,hf,وثّق تقرير صندوق المناخ الأخضر الموافقة على 1.2 مليار دولار من التمويل الجديد لل…,برنامج مرونة السواحل,ORG,ORG
+ar,hf,وثّق تقرير صندوق المناخ الأخضر الموافقة على 1.2 مليار دولار من التمويل الجديد لل…,بنغلاديش,LOC,GPE
+ar,hf,وثّق تقرير صندوق المناخ الأخضر الموافقة على 1.2 مليار دولار من التمويل الجديد لل…,مشروع,ORG,ORG
+ar,hf,وثّق تقرير صندوق المناخ الأخضر الموافقة على 1.2 مليار دولار من التمويل الجديد لل…,المياه,ORG,ORG
+ar,hf,وثّق تقرير صندوق المناخ الأخضر الموافقة على 1.2 مليار دولار من التمويل الجديد لل…,الأردن,LOC,GPE
+ar,hf,أفاد المركز الوطني للثلوج والجليد أن مساحة الجليد البحري في القطب الشمالي بلغت س…,المركز الوطني للثلوج والجليد,ORG,ORG
+ar,hf,أفاد المركز الوطني للثلوج والجليد أن مساحة الجليد البحري في القطب الشمالي بلغت س…,الجليد,LOC,GPE
+ar,hf,أفاد المركز الوطني للثلوج والجليد أن مساحة الجليد البحري في القطب الشمالي بلغت س…,البحر,ORG,ORG
+ar,hf,أفاد المركز الوطني للثلوج والجليد أن مساحة الجليد البحري في القطب الشمالي بلغت س…,ي,LOC,GPE
+ar,hf,أسهم برنامج بنغلاديش للتأهب للأعاصير في خفض معدل الوفيات الناجمة عن الأعاصير بنس…,بنغلاديش,ORG,ORG
+ar,hf,أعلنت المملكة العربية السعودية ضمن رؤية 2030 عن هدف توليد 50% من الكهرباء من مصا…,المملكة العربية السعودية,LOC,GPE
+ar,hf,أعلنت المملكة العربية السعودية ضمن رؤية 2030 عن هدف توليد 50% من الكهرباء من مصا…,نيو,ORG,ORG
+ar,hf,أعلنت المملكة العربية السعودية ضمن رؤية 2030 عن هدف توليد 50% من الكهرباء من مصا…,سدير للطاقة الشمسية,ORG,ORG
+ar,hf,أعلنت المملكة العربية السعودية ضمن رؤية 2030 عن هدف توليد 50% من الكهرباء من مصا…,مبادرة السعودية الخضراء,ORG,ORG
+ar,hf,تكشف البيانات الحديثة أن منطقة الشرق الأوسط وشمال أفريقيا تسجل معدلات احترار تفو…,منطقة الشرق الأوسط,LOC,GPE
+ar,hf,تكشف البيانات الحديثة أن منطقة الشرق الأوسط وشمال أفريقيا تسجل معدلات احترار تفو…,شمال أفريقيا,LOC,GPE
+ar,hf,تكشف البيانات الحديثة أن منطقة الشرق الأوسط وشمال أفريقيا تسجل معدلات احترار تفو…,المتوسط العالمي,ORG,ORG
+ar,hf,تكشف البيانات الحديثة أن منطقة الشرق الأوسط وشمال أفريقيا تسجل معدلات احترار تفو…,الخليج العربي,LOC,GPE
+ar,hf,أعلن البنك الأوروبي لإعادة الإعمار والتنمية عن تمويل بقيمة 500 مليون دولار لمشار…,البنك الأوروبي لإعادة الإعمار والتنمية,ORG,ORG
+ar,hf,أعلن البنك الأوروبي لإعادة الإعمار والتنمية عن تمويل بقيمة 500 مليون دولار لمشار…,الأردن,LOC,GPE
+ar,hf,أعلن البنك الأوروبي لإعادة الإعمار والتنمية عن تمويل بقيمة 500 مليون دولار لمشار…,تون,LOC,GPE
+ar,hf,أعلن البنك الأوروبي لإعادة الإعمار والتنمية عن تمويل بقيمة 500 مليون دولار لمشار…,س,LOC,GPE
+ar,hf,أعلن البنك الأوروبي لإعادة الإعمار والتنمية عن تمويل بقيمة 500 مليون دولار لمشار…,غرب,LOC,GPE
+ar,hf,أعلن البنك الأوروبي لإعادة الإعمار والتنمية عن تمويل بقيمة 500 مليون دولار لمشار…,منطقة جنوب وشرق المتوسط,LOC,GPE
+ar,hf,أظهرت دراسة أجراها باحثون من جامعة الأردن أن مستويات المياه الجوفية في حوض عمّان…,جامعة الأردن,ORG,ORG
+ar,hf,أظهرت دراسة أجراها باحثون من جامعة الأردن أن مستويات المياه الجوفية في حوض عمّان…,حوض عمّان-الزرقاء,LOC,GPE
+ar,hf,رصد علماء المناخ تغيرات كبيرة في أنماط هطول الأمطار فوق منطقة حوض البحر الأبيض ا…,علماء المناخ,ORG,ORG
+ar,hf,رصد علماء المناخ تغيرات كبيرة في أنماط هطول الأمطار فوق منطقة حوض البحر الأبيض ا…,منطقة حوض البحر الأبيض المتوسط,LOC,GPE
+ar,hf,أطلقت الحكومة الأردنية برنامجاً وطنياً لترشيد استهلاك المياه في القطاع الزراعي ي…,الحكومة,LOC,GPE
+ar,hf,أطلقت الحكومة الأردنية برنامجاً وطنياً لترشيد استهلاك المياه في القطاع الزراعي ي…,الأردنية,LOC,GPE
+ar,hf,أطلقت الحكومة الأردنية برنامجاً وطنياً لترشيد استهلاك المياه في القطاع الزراعي ي…,البنك الدولي,ORG,ORG
+ar,hf,أصدرت الوكالة الدولية للطاقة المتجددة تقريرها السنوي مؤكدة أن تكلفة الطاقة الشمس…,الوكالة الدولية للطاقة المتجددة,ORG,ORG
+ar,hf,أصدرت الوكالة الدولية للطاقة المتجددة تقريرها السنوي مؤكدة أن تكلفة الطاقة الشمس…,القدرة العالمية,ORG,ORG
+ar,hf,أصدرت الوكالة الدولية للطاقة المتجددة تقريرها السنوي مؤكدة أن تكلفة الطاقة الشمس…,الشمس,ORG,ORG
+ar,hf,أصدرت الوكالة الدولية للطاقة المتجددة تقريرها السنوي مؤكدة أن تكلفة الطاقة الشمس…,الصين,LOC,GPE
+ar,hf,أصدرت الوكالة الدولية للطاقة المتجددة تقريرها السنوي مؤكدة أن تكلفة الطاقة الشمس…,الولايات المتحدة,LOC,GPE
+ar,hf,أصدرت الوكالة الدولية للطاقة المتجددة تقريرها السنوي مؤكدة أن تكلفة الطاقة الشمس…,واله,LOC,GPE
+ar,hf,أصدرت الوكالة الدولية للطاقة المتجددة تقريرها السنوي مؤكدة أن تكلفة الطاقة الشمس…,ند,LOC,GPE
